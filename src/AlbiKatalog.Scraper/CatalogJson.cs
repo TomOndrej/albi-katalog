@@ -20,7 +20,7 @@ public static class CatalogJson
 
     public static Catalog Deserialize(string json) =>
         JsonSerializer.Deserialize<Catalog>(json, Options)
-        ?? throw new InvalidDataException("Prázdný katalog.");
+        ?? throw new InvalidDataException("Empty catalog.");
 
     public static Catalog? TryLoad(string? path) =>
         path is not null && File.Exists(path) ? Deserialize(File.ReadAllText(path)) : null;

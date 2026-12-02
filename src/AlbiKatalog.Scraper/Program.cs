@@ -4,15 +4,15 @@ var opts = ParseArgs(args);
 if (opts is null)
 {
     Console.Error.WriteLine("""
-        Použití: AlbiKatalog.Scraper --out catalog.json [volby]
-          --previous <soubor>     předchozí katalog (výchozí = --out)
-          --full                  načíst všechny stránky, ne jen změněné
-          --local-cache <složka>  součty počítat z lokálních .bnl, pokud sedí velikost
-          --max-hash-gb <n>       max. GB stažených kvůli součtům v jednom běhu
-          --max-concurrency <n>   souběžné požadavky (výchozí 2)
-          --delay-ms <n>          pauza po každém požadavku (výchozí 300)
-          --keepalive-days <n>    zapsat checkedAt i beze změny po n dnech (výchozí 25)
-          --min-ratio <0-1>       min. podíl knížek oproti minule (výchozí 0.8)
+        Usage: AlbiKatalog.Scraper --out catalog.json [options]
+          --previous <file>       previous catalog (default = --out)
+          --full                  fetch all pages, not only changed ones
+          --local-cache <dir>     hash local .bnl files when their size matches
+          --max-hash-gb <n>       max GB downloaded for hashing in one run
+          --max-concurrency <n>   concurrent requests (default 2)
+          --delay-ms <n>          pause after each request (default 300)
+          --keepalive-days <n>    rewrite checkedAt even without changes after n days (default 25)
+          --min-ratio <0-1>       min ratio of books compared to the previous catalog (default 0.8)
         """);
     return 2;
 }
@@ -32,19 +32,19 @@ try
 }
 catch (Exception ex)
 {
-    Console.Error.WriteLine($"CHYBA: {ex.Message}");
+    Console.Error.WriteLine($"ERROR: {ex.Message}");
     return 1;
 }
 
 // Safeguards against a broken website.
 if (built.Books.Count == 0)
 {
-    Console.Error.WriteLine("CHYBA: nenalezena žádná knížka – katalog nezapisuji.");
+    Console.Error.WriteLine("ERROR: no books found – catalog not written.");
     return 1;
 }
 if (previous is not null && built.Books.Count < previous.Books.Count * opts.MinRatio)
 {
-    Console.Error.WriteLine($"CHYBA: knížek je {built.Books.Count}, minule {previous.Books.Count} – propad, katalog nezapisuji.");
+    Console.Error.WriteLine($"ERROR: {built.Books.Count} books found, previously {previous.Books.Count} – too large a drop, catalog not written.");
     return 1;
 }
 
@@ -71,8 +71,8 @@ if (toWrite is not null)
 
 var files = built.Books.Sum(b => b.Files.Count);
 var missingHash = built.Books.Sum(b => b.Files.Count(f => f.Sha256 is null));
-Console.WriteLine($"Výsledek: {reason}; knížek {built.Books.Count}, souborů {files}, bez součtu {missingHash}; " +
-                  $"načteno stránek {updater.PagesFetched}, spočítáno součtů {updater.FilesHashed}.");
+Console.WriteLine($"Result: {reason}; books {built.Books.Count}, files {files}, missing hash {missingHash}; " +
+                  $"pages fetched {updater.PagesFetched}, files hashed {updater.FilesHashed}.");
 
 if (Environment.GetEnvironmentVariable("GITHUB_OUTPUT") is { Length: > 0 } ghOut)
     await File.AppendAllTextAsync(ghOut, $"reason={reason}\nbooks={built.Books.Count}\n");

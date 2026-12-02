@@ -6,7 +6,7 @@ namespace AlbiKatalog.Scraper.Tests;
 public class CatalogTests
 {
     private static readonly SitemapEntry Entry =
-        new("https://www.kouzelnecteni.cz/nejaka-kniha", new DateTimeOffset(2026, 1, 2, 3, 4, 5, TimeSpan.Zero));
+        new("https://www.kouzelnecteni.cz/some-book", new DateTimeOffset(2026, 1, 2, 3, 4, 5, TimeSpan.Zero));
 
     private static BookFile F(string url, string? sha) => new()
     {
@@ -19,27 +19,27 @@ public class CatalogTests
     [Fact]
     public void BuildBook_MergesSameContentIntoAltUrls()
     {
-        var book = CatalogUpdater.BuildBook(Entry, "Kniha", ["https://x/c.jpg", "https://x/1.jpg"],
+        var book = CatalogUpdater.BuildBook(Entry, "Book", ["https://x/c.jpg", "https://x/1.jpg"],
         [
-            F("https://albidownload.eu/b/kniha_1234.bnl", "aa"),
-            F("https://albidownload.eu/a/kniha_1234.bnl", "aa"),
-            F("https://albidownload.eu/c/jina.bnl", "bb"),
+            F("https://albidownload.eu/b/book_1234.bnl", "aa"),
+            F("https://albidownload.eu/a/book_1234.bnl", "aa"),
+            F("https://albidownload.eu/c/other.bnl", "bb"),
         ]);
 
-        Assert.Equal("nejaka-kniha", book.Id);
+        Assert.Equal("some-book", book.Id);
         Assert.Equal("1234", book.Number);
         Assert.Equal("https://x/c.jpg", book.CoverUrl);
         Assert.Equal(["https://x/1.jpg"], book.ImageUrls);
         Assert.Equal(2, book.Files.Count);
         var merged = book.Files.Single(f => f.Sha256 == "aa");
-        Assert.Equal("https://albidownload.eu/a/kniha_1234.bnl", merged.Url);
-        Assert.Equal(["https://albidownload.eu/b/kniha_1234.bnl"], merged.AltUrls);
+        Assert.Equal("https://albidownload.eu/a/book_1234.bnl", merged.Url);
+        Assert.Equal(["https://albidownload.eu/b/book_1234.bnl"], merged.AltUrls);
     }
 
     [Fact]
     public void BuildBook_DoesNotMergeFilesWithoutHash()
     {
-        var book = CatalogUpdater.BuildBook(Entry, "Kniha", [],
+        var book = CatalogUpdater.BuildBook(Entry, "Book", [],
             [F("https://albidownload.eu/a/x.bnl", null), F("https://albidownload.eu/b/x.bnl", null)]);
         Assert.Equal(2, book.Files.Count);
         Assert.Null(book.CoverUrl);

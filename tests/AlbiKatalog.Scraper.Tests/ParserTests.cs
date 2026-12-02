@@ -53,9 +53,9 @@ public class ParserTests
     {
         var entries = SitemapReader.Parse(Fixture("sitemap.xml"), "www.kouzelnecteni.cz");
         Assert.Equal(3, entries.Count);
-        Assert.DoesNotContain(entries, e => e.Url.Contains("jinydomena"));
+        Assert.DoesNotContain(entries, e => e.Url.Contains("otherdomain"));
         Assert.Equal(new DateTimeOffset(2026, 9, 26, 10, 0, 0, TimeSpan.Zero),
             entries.Single(e => e.Url.EndsWith("/velka-kniha-her")).LastMod);
-        Assert.Null(entries.Single(e => e.Url.EndsWith("/bez-data")).LastMod);
+        Assert.Null(entries.Single(e => e.Url.EndsWith("/no-lastmod")).LastMod);
     }
 }

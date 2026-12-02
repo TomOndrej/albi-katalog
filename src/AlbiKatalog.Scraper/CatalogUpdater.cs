@@ -21,7 +21,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
     public async Task<Catalog> BuildAsync(Catalog? previous, CancellationToken ct)
     {
         var sitemap = SitemapReader.Parse(await http.GetStringAsync(options.SitemapUrl, ct), options.Host);
-        log.WriteLine($"Sitemap: {sitemap.Count} adres.");
+        log.WriteLine($"Sitemap: {sitemap.Count} URLs.");
 
         var prevBooks = previous?.Books.ToDictionary(b => b.PageUrl, StringComparer.Ordinal) ?? [];
         var prevFiles = (previous?.Books ?? [])
@@ -43,7 +43,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
         }
 
         var toFetch = pages.Where(p => p.Fetch).ToList();
-        log.WriteLine($"Načítám {toFetch.Count} stránek ({(options.Full ? "plný průchod" : "jen změněné")}).");
+        log.WriteLine($"Fetching {toFetch.Count} pages ({(options.Full ? "full crawl" : "changed only")}).");
 
         var failures = 0;
         var fetched = await Task.WhenAll(toFetch.Select(async p =>
@@ -63,7 +63,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
         PagesFetched = toFetch.Count - failures;
 
         if (toFetch.Count > 0 && failures > Math.Max(2, toFetch.Count * options.MaxPageFailureRatio))
-            throw new InvalidOperationException($"Nepodařilo se načíst {failures} z {toFetch.Count} stránek.");
+            throw new InvalidOperationException($"Failed to fetch {failures} of {toFetch.Count} pages.");
 
         // Book skeletons: (page, title, images, file URLs)
         var skeletons = new List<(SitemapEntry Entry, string Title, List<string> Images, List<string> Urls)>();
@@ -79,7 +79,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
 
         // HEAD every unique file (PoliteHttp limits concurrency).
         var urls = skeletons.SelectMany(s => s.Urls).Distinct(StringComparer.Ordinal).ToList();
-        log.WriteLine($"Kontroluji {urls.Count} souborů (HEAD).");
+        log.WriteLine($"Checking {urls.Count} files (HEAD).");
         var heads = (await Task.WhenAll(urls.Select(async u =>
         {
             try { return (Url: u, Head: (HeadResult?)await http.HeadAsync(u, ct)); }
@@ -176,14 +176,14 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
                 await using var fs = new FileStream(local, FileMode.Open, FileAccess.Read, FileShare.Read, 1 << 20, useAsync: true);
                 var h = await FileHasher.HashAsync(fs, ct);
                 FilesHashed++;
-                log.WriteLine($"  # {fileName} ({size / 1048576} MB) – lokálně");
+                log.WriteLine($"  # {fileName} ({size / 1048576} MB) – local file");
                 return h;
             }
         }
 
         if (options.MaxHashBytes is { } max && _hashedBytes + (size ?? 0) > max)
         {
-            log.WriteLine($"  - {fileName}: přeskočeno, překročen limit stahování pro součty");
+            log.WriteLine($"  - {fileName}: skipped, hash download limit reached");
             return null;
         }
 
@@ -193,11 +193,11 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
             _hashedBytes += h.Length;
             if (size is not null && h.Length != size)
             {
-                log.WriteLine($"  ! {fileName}: staženo {h.Length} B, server hlásil {size} B – součet zahozen");
+                log.WriteLine($"  ! {fileName}: downloaded {h.Length} B but server reported {size} B – hash discarded");
                 return null;
             }
             FilesHashed++;
-            log.WriteLine($"  # {fileName} ({h.Length / 1048576} MB) – z webu");
+            log.WriteLine($"  # {fileName} ({h.Length / 1048576} MB) – downloaded");
             return h;
         }
         catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or IOException)

@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.schema.json",
-  "title": "Katalog knížek Albi Kouzelné čtení",
+  "title": "Albi Kouzelné čtení book catalog",
   "type": "object",
   "required": ["schemaVersion", "generatedAt", "checkedAt", "source", "books"],
   "properties": {
     "schemaVersion": { "const": 1 },
-    "generatedAt": { "type": "string", "format": "date-time", "description": "Kdy se obsah naposledy změnil." },
-    "checkedAt": { "type": "string", "format": "date-time", "description": "Kdy byl katalog naposledy ověřen proti webu." },
+    "generatedAt": { "type": "string", "format": "date-time", "description": "When the content last changed." },
+    "checkedAt": { "type": "string", "format": "date-time", "description": "When the catalog was last verified against the website." },
     "source": { "type": "string", "format": "uri" },
     "books": { "type": "array", "items": { "$ref": "#/$defs/book" } }
   },
@@ -16,9 +16,9 @@
       "type": "object",
       "required": ["id", "title", "pageUrl", "files"],
       "properties": {
-        "id": { "type": "string", "description": "Slug stránky knížky." },
+        "id": { "type": "string", "description": "Slug of the book page." },
         "title": { "type": "string" },
-        "number": { "type": ["string", "null"], "pattern": "^[0-9]{3,5}$", "description": "Číslo z přípony _NNNN v názvu souboru." },
+        "number": { "type": ["string", "null"], "pattern": "^[0-9]{3,5}$", "description": "Book number from the _NNNN suffix of the file name." },
         "pageUrl": { "type": "string", "format": "uri" },
         "pageLastmod": { "type": ["string", "null"], "format": "date-time" },
         "coverUrl": { "type": ["string", "null"], "format": "uri" },
@@ -32,10 +32,10 @@
       "properties": {
         "fileName": { "type": "string" },
         "url": { "type": "string", "format": "uri" },
-        "altUrls": { "type": "array", "items": { "type": "string", "format": "uri" }, "description": "Další adresy se stejným obsahem." },
+        "altUrls": { "type": "array", "items": { "type": "string", "format": "uri" }, "description": "Other URLs with identical content." },
         "size": { "type": ["integer", "null"], "minimum": 0 },
-        "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 celého souboru." },
-        "headSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 prvního 1 MiB souboru." }
+        "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the whole file." },
+        "headSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the first 1 MiB of the file." }
       }
     }
   }
