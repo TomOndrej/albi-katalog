@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.schema.json",
+  "title": "Katalog knížek Albi Kouzelné čtení",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "checkedAt", "source", "books"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generatedAt": { "type": "string", "format": "date-time", "description": "Kdy se obsah naposledy změnil." },
+    "checkedAt": { "type": "string", "format": "date-time", "description": "Kdy byl katalog naposledy ověřen proti webu." },
+    "source": { "type": "string", "format": "uri" },
+    "books": { "type": "array", "items": { "$ref": "#/$defs/book" } }
+  },
+  "$defs": {
+    "book": {
+      "type": "object",
+      "required": ["id", "title", "pageUrl", "files"],
+      "properties": {
+        "id": { "type": "string", "description": "Slug stránky knížky." },
+        "title": { "type": "string" },
+        "number": { "type": ["string", "null"], "pattern": "^[0-9]{3,5}$", "description": "Číslo z přípony _NNNN v názvu souboru." },
+        "pageUrl": { "type": "string", "format": "uri" },
+        "pageLastmod": { "type": ["string", "null"], "format": "date-time" },
+        "coverUrl": { "type": ["string", "null"], "format": "uri" },
+        "imageUrls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+        "files": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/file" } }
+      }
+    },
+    "file": {
+      "type": "object",
+      "required": ["fileName", "url"],
+      "properties": {
+        "fileName": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "altUrls": { "type": "array", "items": { "type": "string", "format": "uri" }, "description": "Další adresy se stejným obsahem." },
+        "size": { "type": ["integer", "null"], "minimum": 0 },
+        "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 celého souboru." },
+        "headSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 prvního 1 MiB souboru." }
+      }
+    }
+  }
+}

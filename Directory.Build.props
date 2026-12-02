@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <!-- Target framework. To build locally without the .NET 11 SDK, set the environment variable ALBI_TFM=net10.0 -->
+    <AlbiTfm Condition="'$(ALBI_TFM)' != ''">$(ALBI_TFM)</AlbiTfm>
+    <AlbiTfm Condition="'$(AlbiTfm)' == ''">net11.0</AlbiTfm>
+    <TargetFramework>$(AlbiTfm)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+</Project>
