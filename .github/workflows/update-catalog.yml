@@ -53,15 +53,15 @@ jobs:
       - name: Uložit změny
         run: |
           if git diff --quiet -- catalog.json; then
-            echo "Katalog beze změny."
+            echo "Catalog unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ "${{ steps.scrape.outputs.reason }}" = "keepalive" ]; then
-            MSG="Katalog ověřen, beze změny"
+            MSG="chore(catalog): verify catalog, no changes"
           else
-            MSG="Aktualizace katalogu (${{ steps.scrape.outputs.books }} knížek)"
+            MSG="chore(catalog): update catalog (${{ steps.scrape.outputs.books }} books)"
           fi
           git commit -m "$MSG" -- catalog.json
           git push
