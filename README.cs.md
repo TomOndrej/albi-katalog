@@ -1,0 +1,38 @@
+# Katalog knížek Albi Kouzelné čtení
+
+[English](README.md) | **Čeština**
+
+Strojově čitelný seznam zvukových souborů (`.bnl`) ke knížkám pro Albi tužku, sestavený z veřejných stránek [kouzelnecteni.cz](https://www.kouzelnecteni.cz).
+
+> Neoficiální projekt, nemá nic společného se společností Albi. Repozitář obsahuje jen údaje a odkazy. Soubory `.bnl` i obrázky zůstávají na serverech Albi.
+
+## Použití
+
+```
+https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.json
+```
+
+Formát popisuje [`catalog.schema.json`](catalog.schema.json). U každé knížky je:
+- název a číslo,
+- odkaz na stránku a obrázky,
+- seznam souborů s velikostí a dvěma kontrolními součty:
+  - `sha256`: celý soubor. Slouží ke kontrole po stažení nebo nahrání do tužky.
+  - `headSha256`: první 1 MiB. Slouží k rychlému rozpoznání souboru, který už v tužce je, i pod jiným jménem.
+
+Stejný soubor může patřit k více knížkám (např. rozšíření „Na farmě“). Poznáte ho podle stejného `sha256`.
+
+## Jak se katalog obnovuje
+
+GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) běží denně:
+- Načte `sitemap.xml` a stáhne jen stránky, které se podle `lastmod` změnily. V neděli projde všechny stránky.
+- U všech souborů ověří velikost (HEAD). Kontrolní součty počítá jen u nových souborů nebo u souborů se změněnou velikostí: stáhne je proudově a nikam je neukládá. Server neposílá ETag a jeho `Last-Modified` neodpovídá změně souboru, proto se změna pozná jen podle velikosti.
+- Commit vytvoří jen při změně. Pokud se 25 dní nic nezmění, zapíše aspoň nové `checkedAt`.
+- Má pojistky: když knížek ubude o víc než 20 % nebo se nepodaří načíst stránky, katalog se nepřepíše a běh selže.
+
+## Lokální spuštění
+
+```
+dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [--full] [--local-cache <složka s .bnl>]
+```
+
+S `--local-cache` se součty počítají z již stažených souborů, pokud sedí velikost. Bez .NET 11 SDK lze přeložit pro .NET 10: nastavte proměnnou prostředí `ALBI_TFM=net10.0`.

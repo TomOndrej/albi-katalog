@@ -1,36 +1,38 @@
-# Katalog knížek Albi Kouzelné čtení
+# Albi Kouzelné čtení book catalog
 
-Strojově čitelný seznam zvukových souborů (`.bnl`) ke knížkám pro Albi tužku, sestavený z veřejných stránek [kouzelnecteni.cz](https://www.kouzelnecteni.cz).
+**English** | [Čeština](README.cs.md)
 
-> Neoficiální projekt, nemá nic společného se společností Albi. Repozitář obsahuje jen údaje a odkazy. Soubory `.bnl` i obrázky zůstávají na serverech Albi.
+A machine-readable list of the audio files (`.bnl`) for books used with the Albi talking pen ("Albi tužka"), built from the public website [kouzelnecteni.cz](https://www.kouzelnecteni.cz).
 
-## Použití
+> Unofficial project, not affiliated with Albi. The repository contains only metadata and links. The `.bnl` files and images stay on Albi's servers.
+
+## Usage
 
 ```
 https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.json
 ```
 
-Formát popisuje [`catalog.schema.json`](catalog.schema.json). U každé knížky je:
-- název a číslo,
-- odkaz na stránku a obrázky,
-- seznam souborů s velikostí a dvěma kontrolními součty:
-  - `sha256`: celý soubor. Slouží ke kontrole po stažení nebo nahrání do tužky.
-  - `headSha256`: první 1 MiB. Slouží k rychlému rozpoznání souboru, který už v tužce je, i pod jiným jménem.
+The format is described by [`catalog.schema.json`](catalog.schema.json). Each book has:
+- title and number,
+- link to its page and images,
+- list of files with their size and two checksums:
+  - `sha256`: the whole file. Use it to verify a file after downloading it or copying it to the pen.
+  - `headSha256`: the first 1 MiB. Use it to quickly recognize a file that is already on the pen, even under a different name.
 
-Stejný soubor může patřit k více knížkám (např. rozšíření „Na farmě“). Poznáte ho podle stejného `sha256`.
+The same file can belong to several books (e.g. the "Na farmě" expansions). They share the same `sha256`.
 
-## Jak se katalog obnovuje
+## How the catalog is updated
 
-GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) běží denně:
-- Načte `sitemap.xml` a stáhne jen stránky, které se podle `lastmod` změnily. V neděli projde všechny stránky.
-- U všech souborů ověří velikost (HEAD). Kontrolní součty počítá jen u nových souborů nebo u souborů se změněnou velikostí: stáhne je proudově a nikam je neukládá. Server neposílá ETag a jeho `Last-Modified` neodpovídá změně souboru, proto se změna pozná jen podle velikosti.
-- Commit vytvoří jen při změně. Pokud se 25 dní nic nezmění, zapíše aspoň nové `checkedAt`.
-- Má pojistky: když knížek ubude o víc než 20 % nebo se nepodaří načíst stránky, katalog se nepřepíše a běh selže.
+The GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) runs daily:
+- It reads `sitemap.xml` and fetches only the pages whose `lastmod` has changed. On Sundays it fetches all pages.
+- It checks the size of every file (HEAD). Checksums are computed only for new files or files whose size changed: they are streamed and never stored. The server sends no ETag and its `Last-Modified` does not reflect file changes, so size is the only change signal.
+- It commits only when something changed. If nothing changes for 25 days, it still updates `checkedAt`.
+- It has safeguards: if the number of books drops by more than 20 % or pages fail to load, the catalog is not overwritten and the run fails.
 
-## Lokální spuštění
+## Running locally
 
 ```
-dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [--full] [--local-cache <složka s .bnl>]
+dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [--full] [--local-cache <folder with .bnl files>]
 ```
 
-S `--local-cache` se součty počítají z již stažených souborů, pokud sedí velikost. Bez .NET 11 SDK lze přeložit pro .NET 10: nastavte proměnnou prostředí `ALBI_TFM=net10.0`.
+With `--local-cache`, checksums are computed from already downloaded files when their size matches. To build without the .NET 11 SDK, target .NET 10 by setting the environment variable `ALBI_TFM=net10.0`.
