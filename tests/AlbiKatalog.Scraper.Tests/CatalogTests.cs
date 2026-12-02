@@ -70,16 +70,20 @@ public class CatalogTests
 
     [Theory]
     [InlineData(100)]
+    [InlineData(FileHasher.PrefixSize)]
+    [InlineData(FileHasher.PrefixSize + 1)]
     [InlineData(FileHasher.HeadSize)]
     [InlineData(FileHasher.HeadSize * 3 + 17)]
-    public async Task Hasher_FullAndHead(int length)
+    public async Task Hasher_FullHeadAndPrefix(int length)
     {
         var data = new byte[length];
         new Random(42).NextBytes(data);
         var h = await FileHasher.HashAsync(new MemoryStream(data), CancellationToken.None);
 
+        static string Sha(ReadOnlySpan<byte> bytes) => Convert.ToHexStringLower(SHA256.HashData(bytes));
         Assert.Equal(length, h.Length);
-        Assert.Equal(Convert.ToHexStringLower(SHA256.HashData(data)), h.Sha256);
-        Assert.Equal(Convert.ToHexStringLower(SHA256.HashData(data.AsSpan(0, Math.Min(length, FileHasher.HeadSize)))), h.HeadSha256);
+        Assert.Equal(Sha(data), h.Sha256);
+        Assert.Equal(Sha(data.AsSpan(0, Math.Min(length, FileHasher.HeadSize))), h.HeadSha256);
+        Assert.Equal(Sha(data.AsSpan(0, Math.Min(length, FileHasher.PrefixSize))), h.PrefixSha256);
     }
 }

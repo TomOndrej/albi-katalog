@@ -15,9 +15,10 @@ https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.json
 Formát popisuje [`catalog.schema.json`](catalog.schema.json). U každé knížky je:
 - název a číslo,
 - odkaz na stránku a obrázky,
-- seznam souborů s velikostí a dvěma kontrolními součty:
+- seznam souborů s velikostí a třemi kontrolními součty:
   - `sha256`: celý soubor. Slouží ke kontrole po stažení nebo nahrání do tužky.
-  - `headSha256`: první 1 MiB. Slouží k rychlému rozpoznání souboru, který už v tužce je, i pod jiným jménem.
+  - `prefixSha256`: prvních 64 KiB. Spolu s velikostí slouží k rychlému rozpoznání souboru, který už v tužce je, i pod jiným jménem (přečíst 64 KiB z tužky trvá asi 13 ms na soubor).
+  - `headSha256`: první 1 MiB. Starší alternativa k `prefixSha256`.
 
 Stejný soubor může patřit k více knížkám (např. rozšíření „Na farmě“). Poznáte ho podle stejného `sha256`.
 

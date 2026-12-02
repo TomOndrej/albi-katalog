@@ -35,7 +35,8 @@
         "altUrls": { "type": "array", "items": { "type": "string", "format": "uri" }, "description": "Other URLs with identical content." },
         "size": { "type": ["integer", "null"], "minimum": 0 },
         "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the whole file." },
-        "headSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the first 1 MiB of the file." }
+        "headSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the first 1 MiB of the file." },
+        "prefixSha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the first 64 KiB of the file. Together with the size it identifies a file quickly." }
       }
     }
   }

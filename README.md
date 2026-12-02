@@ -15,9 +15,10 @@ https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.json
 The format is described by [`catalog.schema.json`](catalog.schema.json). Each book has:
 - title and number,
 - link to its page and images,
-- list of files with their size and two checksums:
+- list of files with their size and three checksums:
   - `sha256`: the whole file. Use it to verify a file after downloading it or copying it to the pen.
-  - `headSha256`: the first 1 MiB. Use it to quickly recognize a file that is already on the pen, even under a different name.
+  - `prefixSha256`: the first 64 KiB. Together with the size, use it to quickly recognize a file that is already on the pen, even under a different name (reading 64 KiB from the pen takes ~13 ms per file).
+  - `headSha256`: the first 1 MiB. Older alternative to `prefixSha256`.
 
 The same file can belong to several books (e.g. the "Na farmě" expansions). They share the same `sha256`.
 

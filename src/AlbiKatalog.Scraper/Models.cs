@@ -36,4 +36,9 @@ public sealed record BookFile
     public string? Sha256 { get; init; }
     /// <summary>SHA-256 of the first 1 MiB of the file (the whole file if smaller).</summary>
     public string? HeadSha256 { get; init; }
+    /// <summary>
+    /// SHA-256 of the first 64 KiB of the file (the whole file if smaller). Reading 64 KiB from the pen is ~16x faster
+    /// than 1 MiB and, together with the size, still identifies every file in the catalog.
+    /// </summary>
+    public string? PrefixSha256 { get; init; }
 }

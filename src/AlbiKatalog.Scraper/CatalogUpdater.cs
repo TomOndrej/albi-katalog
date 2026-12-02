@@ -159,11 +159,15 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
         };
 
         // Same URL and the exact same size => same content (see BookFile for why dates are not used).
-        if (prev is { Sha256: not null } && head.Size is not null && prev.Size == head.Size)
-            return file with { Sha256 = prev.Sha256, HeadSha256 = prev.HeadSha256 };
+        // A missing hash (e.g. a field added to the catalog later) forces a recompute.
+        if (prev is { Sha256: not null, HeadSha256: not null, PrefixSha256: not null } &&
+            head.Size is not null && prev.Size == head.Size)
+            return file with { Sha256 = prev.Sha256, HeadSha256 = prev.HeadSha256, PrefixSha256 = prev.PrefixSha256 };
 
         var hashes = await TryHashAsync(url, fileName, head.Size, ct);
-        return hashes is null ? file : file with { Sha256 = hashes.Sha256, HeadSha256 = hashes.HeadSha256 };
+        return hashes is null
+            ? file
+            : file with { Sha256 = hashes.Sha256, HeadSha256 = hashes.HeadSha256, PrefixSha256 = hashes.PrefixSha256 };
     }
 
     private async Task<FileHashes?> TryHashAsync(string url, string fileName, long? size, CancellationToken ct)
