@@ -36,3 +36,7 @@ dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [-
 ```
 
 With `--local-cache`, checksums are computed from already downloaded files when their size matches. To build without the .NET 11 SDK, target .NET 10 by setting the environment variable `ALBI_TFM=net10.0`.
+
+## License
+
+[MIT](LICENSE)

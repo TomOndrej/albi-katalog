@@ -36,3 +36,7 @@ dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [-
 ```
 
 S `--local-cache` se součty počítají z již stažených souborů, pokud sedí velikost. Bez .NET 11 SDK lze přeložit pro .NET 10: nastavte proměnnou prostředí `ALBI_TFM=net10.0`.
+
+## Licence
+
+[MIT](LICENSE)
