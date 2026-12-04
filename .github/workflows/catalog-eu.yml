@@ -1,0 +1,23 @@
+name: Catalog EU / Tolki (albi.eu)
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # daily, full crawl on Sundays
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Full crawl of all pages"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/_update-catalog.yml
+    with:
+      site: eu
+      full: ${{ inputs.full == true }}

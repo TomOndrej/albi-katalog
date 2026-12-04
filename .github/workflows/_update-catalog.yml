@@ -1,0 +1,59 @@
+name: Update catalog (reusable)
+
+on:
+  workflow_call:
+    inputs:
+      site:
+        description: "Site id passed to --site (cz, pl, eu)"
+        type: string
+        required: true
+      full:
+        description: "Full crawl of all pages"
+        type: boolean
+        default: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    concurrency:
+      group: catalog-update-${{ inputs.site }}
+      cancel-in-progress: false
+    env:
+      SITE: ${{ inputs.site }}
+      OUT: catalogs/${{ inputs.site }}.json
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "11.0.x"
+
+      - name: Build catalog
+        id: scrape
+        run: |
+          FULL=""
+          if [ "${{ inputs.full }}" = "true" ] || [ "$(date -u +%u)" = "7" ]; then FULL="--full"; fi
+          dotnet run -c Release --project src/AlbiKatalog.Scraper -- --site "$SITE" --out "$OUT" $FULL --max-hash-gb 5
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- "$OUT"; then
+            echo "Catalog unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ steps.scrape.outputs.reason }}" = "keepalive" ]; then
+            MSG="chore(catalog-$SITE): verify catalog, no changes"
+          else
+            MSG="chore(catalog-$SITE): update catalog (${{ steps.scrape.outputs.books }} books)"
+          fi
+          git commit -m "$MSG" -- "$OUT"
+          # Other sites may have pushed in the meantime; they only touch their own files.
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

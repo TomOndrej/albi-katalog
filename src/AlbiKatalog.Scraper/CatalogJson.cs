@@ -10,7 +10,7 @@ public static class CatalogJson
     {
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
         WriteIndented = true,
-        // Keep Czech characters readable instead of \uXXXX escapes.
+        // Keep Czech/Polish characters readable instead of \uXXXX escapes.
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
         DefaultIgnoreCondition = JsonIgnoreCondition.Never,
     };

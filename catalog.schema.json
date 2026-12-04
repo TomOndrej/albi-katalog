@@ -8,7 +8,7 @@
     "schemaVersion": { "const": 1 },
     "generatedAt": { "type": "string", "format": "date-time", "description": "When the content last changed." },
     "checkedAt": { "type": "string", "format": "date-time", "description": "When the catalog was last verified against the website." },
-    "source": { "type": "string", "format": "uri" },
+    "source": { "type": "string", "format": "uri", "description": "Base URL of the website the catalog was built from." },
     "books": { "type": "array", "items": { "$ref": "#/$defs/book" } }
   },
   "$defs": {
@@ -18,7 +18,7 @@
       "properties": {
         "id": { "type": "string", "description": "Slug of the book page." },
         "title": { "type": "string" },
-        "number": { "type": ["string", "null"], "pattern": "^[0-9]{3,5}$", "description": "Book number from the _NNNN suffix of the file name." },
+        "number": { "type": ["string", "null"], "pattern": "^[0-9]{3,5}$", "description": "Book number from the _NNNN suffix (or NNNN_ prefix) of the file name." },
         "pageUrl": { "type": "string", "format": "uri" },
         "pageLastmod": { "type": ["string", "null"], "format": "date-time" },
         "coverUrl": { "type": ["string", "null"], "format": "uri" },

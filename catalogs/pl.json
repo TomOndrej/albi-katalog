@@ -1,0 +1,2702 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T17:13:26+00:00",
+  "checkedAt": "2026-12-04T17:13:26+00:00",
+  "source": "https://www.czytajzalbikiem.pl",
+  "books": [
+    {
+      "id": "atlas-swiata",
+      "title": "Atlas świata",
+      "number": "2493",
+      "pageUrl": "https://www.czytajzalbikiem.pl/atlas-swiata",
+      "pageLastmod": "2025-10-31T14:35:24+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330164170/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72397/72397-20220321-155318.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330095725/file/edee/edeeshop/albi-pl/product/galerie/72397/72397_1-20220321-155322.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330096559/file/edee/edeeshop/albi-pl/product/galerie/72397/72397_2-20220321-155329.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330097158/file/edee/edeeshop/albi-pl/product/galerie/72397/72397_3-20220321-155335.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330097575/file/edee/edeeshop/albi-pl/product/galerie/72397/72397_4-20220321-155340.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330098090/file/edee/edeeshop/albi-pl/product/galerie/72397/72397_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "atlas-swiata_2493.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/03/atlas-swiata_2493.bnl",
+          "altUrls": [],
+          "size": 88694272,
+          "sha256": "a234654b365b7fdc17d5eb4634ae0872aa1cf1c66bbe9d8ff711de8eefeb213c",
+          "headSha256": "bd4356ff7297e0cc069be533d5e556af1a5623af64c9a0aae5c38091c90fe6ca",
+          "prefixSha256": "7766b6463312ae0346fcffe2b6dd824d43e8477b2087ba77a1df909db192f44b"
+        }
+      ]
+    },
+    {
+      "id": "bajki",
+      "title": "Bajki",
+      "number": "3823",
+      "pageUrl": "https://www.czytajzalbikiem.pl/bajki",
+      "pageLastmod": "2025-10-31T14:48:54+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1726641251345/file/edee/2024/09/64561.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1726641270775/file/edee/2024/09/64561_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726641270310/file/edee/2024/09/64561_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726641269699/file/edee/2024/09/64561_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726641269236/file/edee/2024/09/64561_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726641268749/file/edee/2024/09/64561_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "3823_bajki.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/09/3823_bajki.bnl",
+          "altUrls": [],
+          "size": 127580160,
+          "sha256": "4d70523067a48ba47f39720776938f5dc86cf816eb3d6062bedb5c2d7ebe6e19",
+          "headSha256": "c913cf3b176d3ac49835168cafa71ff771545e30043335eaae3fb15d5f1c659b",
+          "prefixSha256": "e462757afad71bf31930c170c1e3a039661192cd5d3bf7a2268870b875562d28"
+        }
+      ]
+    },
+    {
+      "id": "basnie-z-calego-swiata",
+      "title": "Baśnie z całego świata",
+      "number": "3795",
+      "pageUrl": "https://www.czytajzalbikiem.pl/basnie-z-calego-swiata",
+      "pageLastmod": "2025-10-31T14:35:43+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330164779/file/edee/edeeshop/albi-pl/product/hlavni-motiv/84007/kc_pohadky_z_celeho_sveta_3d_zavrena_pl_rgb.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330098508/file/edee/edeeshop/albi-pl/product/galerie/84007/kc_pohadky_z_celeho_sveta_3d_otevrena_pl.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330098915/file/edee/edeeshop/albi-pl/product/galerie/84007/kc_pohadky_z_celeho_sveta_rozehrane_pl.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330098701/file/edee/edeeshop/albi-pl/product/galerie/84007/kc_pohadky_z_celeho_sveta_3d_zavrena_pl.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "basnie-z-calego-swiata_3795.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/84007/basnie-z-calego-swiata_3795.bnl",
+          "altUrls": [],
+          "size": 192207360,
+          "sha256": "df4bd585b2bb24426ed0b6157270d88d005c04c514061f98dc019d780694f8ce",
+          "headSha256": "48dae0c437a4718cde04129b825b8827873f8246703c8fed848db30017e18edd",
+          "prefixSha256": "9782022f2c568ba5e1f25e2e98997600bab2eb50ad4c9e15da0370c4f1b31b64"
+        }
+      ]
+    },
+    {
+      "id": "betlejem",
+      "title": "Betlejem",
+      "number": "2597",
+      "pageUrl": "https://www.czytajzalbikiem.pl/betlejem",
+      "pageLastmod": "2025-10-31T14:33:17+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330152912/file/edee/edeeshop/albi-pl/product/hlavni-motiv/68689/68689.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1731587452319/file/edee/2024/11/bez-tytulu-20241114-133052.png",
+        "https://www.czytajzalbikiem.pl/ver/1716330075237/file/edee/edeeshop/albi-pl/product/galerie/68689/68689_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "2597_betlejem.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/2597_betlejem.bnl",
+          "altUrls": [],
+          "size": 36476928,
+          "sha256": "4bf35a16cac570c4a271c4d569ede2139a540930474846f2e981b2c1b7eeb251",
+          "headSha256": "84ad291028ce7b56356b052e22d428768e2afd683d5709f8b92682a0a49b6049",
+          "prefixSha256": "92970c87703cac4601066946600cf291082093157de4ab7698fceb9b18e127df"
+        }
+      ]
+    },
+    {
+      "id": "biblia",
+      "title": "Biblia",
+      "number": "3574",
+      "pageUrl": "https://www.czytajzalbikiem.pl/biblia",
+      "pageLastmod": "2025-10-31T14:43:40+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330172279/file/edee/edeeshop/albi-pl/product/hlavni-motiv/97934/97934.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330118891/file/edee/edeeshop/albi-pl/product/galerie/97934/97934_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330119068/file/edee/edeeshop/albi-pl/product/galerie/97934/97934_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330119458/file/edee/edeeshop/albi-pl/product/galerie/97934/97934_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330119250/file/edee/edeeshop/albi-pl/product/galerie/97934/97934_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "biblia-dla-dzieci_3574.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/97934/biblia-dla-dzieci_3574.bnl",
+          "altUrls": [],
+          "size": 213818368,
+          "sha256": "a3929c9c2528f145ab9929aefb65911e0c2b866853d21becd349e07fbbaa0807",
+          "headSha256": "b8fae3f99f642bc0d89a23a2dae4307b8f8bcfc69017e529a695bbd6f7b8d85b",
+          "prefixSha256": "6563f2f89a5d659e98f53e7bdd61b45b26107293eaacd663403c65965f8d18c4"
+        }
+      ]
+    },
+    {
+      "id": "boze-narodzenie-na-swiecie-3",
+      "title": "Boże Narodzenie na świecie",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/boze-narodzenie-na-swiecie-3",
+      "pageLastmod": "2025-10-31T14:50:04+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1728631680031/file/edee/2024/10/64564.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1728631836184/file/edee/2024/10/64564_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1728631835021/file/edee/2024/10/64564_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1728631837245/file/edee/2024/10/64564_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "boze-narodzenie-na-swiecie.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/10/boze-narodzenie-na-swiecie.bnl",
+          "altUrls": [],
+          "size": 141091328,
+          "sha256": "818c2c6f9f181e1adff2d377e33c044e72b453a26c3ec43b5ebe05923fa312a5",
+          "headSha256": "95cfd54a52a93fbbd815d843d0f06c6afb9bbb25383b0db98078aa9ef9871947",
+          "prefixSha256": "0e874023c2a3d87021d66c51fe623560d67c513bac6c9e5d980b59bd6624aef2"
+        }
+      ]
+    },
+    {
+      "id": "bylo-sobie-zycie",
+      "title": "Było sobie życie",
+      "number": "4013",
+      "pageUrl": "https://www.czytajzalbikiem.pl/bylo-sobie-zycie",
+      "pageLastmod": "2026-03-10T07:32:38+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1754992395304/file/edee/2025/08/54819.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1754992563443/file/edee/2025/08/54819_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1754992559147/file/edee/2025/08/54819_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1754992556462/file/edee/2025/08/54819_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1754992553023/file/edee/2025/08/54819_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4013_bylo_sobie_zycie.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/01/4013_bylo_sobie_zycie.bnl",
+          "altUrls": [],
+          "size": 303493120,
+          "sha256": "86794fe01cc7a808931273b8e08612334cef763e667bff67d9fe89a690a8fbe5",
+          "headSha256": "eab2b22976dbb5a359eead2c8ac7bfbfe0d7cfdc505e25a448ca7bd85e0ddf0c",
+          "prefixSha256": "1359da21c5bfbecc2aa334a88d0a0fda5660af7b0fafb8825792ed596f9b409c"
+        }
+      ]
+    },
+    {
+      "id": "cialo-czlowieka",
+      "title": "Ciało człowieka",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/cialo-czlowieka",
+      "pageLastmod": "2025-10-31T14:34:09+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330157929/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72304/72304-20220920-150536.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330084353/file/edee/edeeshop/albi-pl/product/galerie/72304/72304_1-20220920-150545.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330085297/file/edee/edeeshop/albi-pl/product/galerie/72304/72304_2-20220920-150551.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330086799/file/edee/edeeshop/albi-pl/product/galerie/72304/72304_4-20220920-150603.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330086217/file/edee/edeeshop/albi-pl/product/galerie/72304/72304_3-20220920-150557.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1705398757-cialo-czlowieka-20250721-110521.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/07/1705398757-cialo-czlowieka-20250721-110521.bnl",
+          "altUrls": [],
+          "size": 116884992,
+          "sha256": "03c49a9f18956890a4131a5420c20150f06f442e831475ea5677c45f86bef775",
+          "headSha256": "7fd152327d226da5f14b25c1b0e21954c08e277585b02c0dcb4cd10da55c6dec",
+          "prefixSha256": "0a849e466ce448b62792f92c22c14a90137227daf1784e0fc8d81a2a7d5d83a1"
+        }
+      ]
+    },
+    {
+      "id": "cialo-czlowieka-zestaw-z-piorem",
+      "title": "Ciało człowieka - zestaw z piórem",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/cialo-czlowieka-zestaw-z-piorem",
+      "pageLastmod": "2025-10-31T14:56:32+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1745322370698/file/edee/2025/04/54294.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1745322426348/file/edee/2025/04/54294_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1745322423346/file/edee/2025/04/54294_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1745322442133/file/edee/2025/04/54294_7.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1745322441236/file/edee/2025/04/54294_6.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1745322436561/file/edee/2025/04/54294_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1745322433459/file/edee/2025/04/54294_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1705398757-cialo-czlowieka-20250721-104906.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/07/1705398757-cialo-czlowieka-20250721-104906.bnl",
+          "altUrls": [],
+          "size": 116884992,
+          "sha256": "03c49a9f18956890a4131a5420c20150f06f442e831475ea5677c45f86bef775",
+          "headSha256": "7fd152327d226da5f14b25c1b0e21954c08e277585b02c0dcb4cd10da55c6dec",
+          "prefixSha256": "0a849e466ce448b62792f92c22c14a90137227daf1784e0fc8d81a2a7d5d83a1"
+        }
+      ]
+    },
+    {
+      "id": "codzienne-czynnosci",
+      "title": "Codzienne czynności",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/codzienne-czynnosci",
+      "pageLastmod": "2025-10-31T14:31:24+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330146167/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34552/34552-20220913-141610.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330057426/file/edee/edeeshop/albi-pl/product/galerie/34552/34552_1-20220913-141629.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330057994/file/edee/edeeshop/albi-pl/product/galerie/34552/34552_2-20220913-141634.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330059203/file/edee/edeeshop/albi-pl/product/galerie/34552/34552_4-20220913-141648.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330058555/file/edee/edeeshop/albi-pl/product/galerie/34552/34552_3-20220913-141641.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330059575/file/edee/edeeshop/albi-pl/product/galerie/34552/34552_5-20220913-141654.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "codzienne-czynnosci.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34552/codzienne-czynnosci.bnl",
+          "altUrls": [],
+          "size": 44680192,
+          "sha256": "f88d9cceee8c986b511d688860fa1b6c79d709ab4efa8ce2f5592763a1d81293",
+          "headSha256": "5010ac53ea7b3f5c8876a77a0f5283ea490c065959b9bc4e751c22bd29800f10",
+          "prefixSha256": "e9b1ad284763d712d1c2d532258498b7c8b63e27fea9603f8987a3679df55f34"
+        }
+      ]
+    },
+    {
+      "id": "dinozaury",
+      "title": "Dinozaury",
+      "number": "2496",
+      "pageUrl": "https://www.czytajzalbikiem.pl/dinozaury",
+      "pageLastmod": "2025-10-31T14:31:58+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330148237/file/edee/edeeshop/albi-pl/product/hlavni-motiv/49361/49361-20220913-133718.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330064501/file/edee/edeeshop/albi-pl/product/galerie/49361/49361_1-20220913-133730.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330064883/file/edee/edeeshop/albi-pl/product/galerie/49361/49361_2-20220913-133735.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330065842/file/edee/edeeshop/albi-pl/product/galerie/49361/49361_4-20220913-133746.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330065294/file/edee/edeeshop/albi-pl/product/galerie/49361/49361_3-20220913-133740.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "dinozaury_2496.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/49361/dinozaury_2496.bnl",
+          "altUrls": [],
+          "size": 136995840,
+          "sha256": "b7eb96aa588a3e7cc875b4c808f8245ce71a9efad18561a2f3f4387e58fbe744",
+          "headSha256": "f5c924bfd9d0b6f31dc173180b573dd487495d642925d26e75afd862a61fd74c",
+          "prefixSha256": "9d4f8738750cb8d139f354260eaad2f267c4b48d5c3292a71f7122a33d420c3a"
+        }
+      ]
+    },
+    {
+      "id": "domowe-zwierzeta",
+      "title": "Domowe zwierzęta",
+      "number": "2621",
+      "pageUrl": "https://www.czytajzalbikiem.pl/domowe-zwierzeta",
+      "pageLastmod": "2026-03-03T11:59:20+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330141594/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34544/34544-20220913-134744.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330041021/file/edee/edeeshop/albi-pl/product/galerie/34544/34544_1-20220913-134802.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330041716/file/edee/edeeshop/albi-pl/product/galerie/34544/34544_2-20220913-134808.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330042446/file/edee/edeeshop/albi-pl/product/galerie/34544/34544_3-20220913-134814.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330043174/file/edee/edeeshop/albi-pl/product/galerie/34544/34544_4-20220913-134819.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330043601/file/edee/edeeshop/albi-pl/product/galerie/34544/34544_5-20220913-134824.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "2621_domowe-zwierzeta.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/03/2621_domowe-zwierzeta.bnl",
+          "altUrls": [],
+          "size": 20832256,
+          "sha256": "bc1deb7536733466600257f0384f12319fbe946f3c26c245668edb58bbc7a339",
+          "headSha256": "d83ffa694ffc0189c7a037fc4f3a763b01bd5227141f516994579de4acc3f875",
+          "prefixSha256": "5bbeb201b480459a26e9042845702fd399dd3f67adf7c9fa120812e055892e42"
+        }
+      ]
+    },
+    {
+      "id": "dzikie-zwierzeta",
+      "title": "Dzikie zwierzęta",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/dzikie-zwierzeta",
+      "pageLastmod": "2025-10-31T14:30:32+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330145372/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34551/34551-20220913-141447.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330055218/file/edee/edeeshop/albi-pl/product/galerie/34551/34551_1-20220913-141455.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330055714/file/edee/edeeshop/albi-pl/product/galerie/34551/34551_2-20220913-141500.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330056553/file/edee/edeeshop/albi-pl/product/galerie/34551/34551_4-20220913-141512.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330056136/file/edee/edeeshop/albi-pl/product/galerie/34551/34551_3-20220913-141506.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "dzikie-zwierzeta.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34551/dzikie-zwierzeta.bnl",
+          "altUrls": [],
+          "size": 21076992,
+          "sha256": "3aa4846063a3ebc2d7004e26f14e4c8925d1ffb0244f4cf666516aec16379843",
+          "headSha256": "de43550d0fa74b37b3c55c24d73552db2ab8b0bfd409a2a9a23643b78c9a11b1",
+          "prefixSha256": "9d76cba0944575c416725bd65fe89213de405990f1de65b2c3d55bfdea314c16"
+        }
+      ]
+    },
+    {
+      "id": "europa-na-talerzu",
+      "title": "Europa na talerzu",
+      "number": "3565",
+      "pageUrl": "https://www.czytajzalbikiem.pl/europa-na-talerzu",
+      "pageLastmod": "2025-10-31T14:43:21+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330169692/file/edee/edeeshop/albi-pl/product/hlavni-motiv/93059/93059-20230530-110210.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330112150/file/edee/edeeshop/albi-pl/product/galerie/93059/93059_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330112961/file/edee/edeeshop/albi-pl/product/galerie/93059/93059_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330112783/file/edee/edeeshop/albi-pl/product/galerie/93059/93059_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330111737/file/edee/edeeshop/albi-pl/product/galerie/93059/93059_1-20230530-110229.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330112394/file/edee/edeeshop/albi-pl/product/galerie/93059/93059_3-20230530-110236.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "europa-na-talerzu_3565.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/93059/europa-na-talerzu_3565.bnl",
+          "altUrls": [],
+          "size": 202911232,
+          "sha256": "fa296aa2e59ef552c660e2d9d4cf9d7073a8434ed5e5c3d056ec53ac9bfbc92e",
+          "headSha256": "e5e5757a9c4ea062e2e88825906f30454f23631d71d5bc9367dac787bc8b32c9",
+          "prefixSha256": "ef56b62b8cd58b12e23754ab3cc32b9051c29cb4d568903bc5f1e3aefd2a86a4"
+        }
+      ]
+    },
+    {
+      "id": "globus",
+      "title": "Globus",
+      "number": "3332",
+      "pageUrl": "https://www.czytajzalbikiem.pl/globus",
+      "pageLastmod": "2026-03-02T09:24:18+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1765283931664/file/edee/2025/12/85080.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1765283950860/file/edee/2025/12/85080_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1729247228703/file/edee/2024/10/60853_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1729247227599/file/edee/2024/10/60853_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1765283961653/file/edee/2025/12/85080_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "globus_2.0_3332.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/03/globus_2.0_3332.bnl",
+          "altUrls": [],
+          "size": 445273600,
+          "sha256": "d7ecb8bd9fae231acc8d5c3861931cbe16a8b361219ea62b76f795857aaee27e",
+          "headSha256": "df0bf061274d82d44fc65cfde1a943e0bfced1e751330d45a4136f8fd0e355e3",
+          "prefixSha256": "be463405721b156692b5a25bbf8f5ddb46b262d7b0c4350a03b0aafe2168e058"
+        }
+      ]
+    },
+    {
+      "id": "globus-junior",
+      "title": "Globus junior",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/globus-junior",
+      "pageLastmod": "2026-09-16T11:24:32+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785841883456/file/edee/2026/08/82357.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1785841999016/file/edee/2026/08/82357_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785842368032/file/edee/2026/08/82357_3-20260804-131927.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785842003460/file/edee/2026/08/82357_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785842009050/file/edee/2026/08/82357_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1784196189-4088_globus-junior.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/08/1784196189-4088_globus-junior.bnl",
+          "altUrls": [],
+          "size": 96668160,
+          "sha256": "2f8a0d1bbda8d65ffd7baa87f36a1c22ffdef40a2bd262afa505b99b9f5ded8b",
+          "headSha256": "6882414f60c68cd2fffa7e59e32534935f7e5fde5dbd07ad7b5dd94a71c2b059",
+          "prefixSha256": "7dd0032598906bb13a953d8593e9e3a59b0edecd59e9f54d2205b45adece6fce"
+        }
+      ]
+    },
+    {
+      "id": "henio-koparka",
+      "title": "Henio Koparka",
+      "number": "3760",
+      "pageUrl": "https://www.czytajzalbikiem.pl/henio-koparka",
+      "pageLastmod": "2025-10-31T14:36:02+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330166438/file/edee/edeeshop/albi-pl/product/hlavni-motiv/89472/89472.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330103639/file/edee/edeeshop/albi-pl/product/galerie/89472/89472_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330103824/file/edee/edeeshop/albi-pl/product/galerie/89472/89472_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330104030/file/edee/edeeshop/albi-pl/product/galerie/89472/89472_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330104216/file/edee/edeeshop/albi-pl/product/galerie/89472/89472_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330104427/file/edee/edeeshop/albi-pl/product/galerie/89472/89472_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "henio-koparka_3760.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/89472/henio-koparka_3760.bnl",
+          "altUrls": [],
+          "size": 29422080,
+          "sha256": "819a8e873c836391629af2f48b7c4f9c6a8dd0f7aec950da539294c25f841e24",
+          "headSha256": "a632b7b8c6aaabf2164cd4193e8d9ec1fd73eaf92b6636f351c5c02984eb0957",
+          "prefixSha256": "29eedc411781fb07849100a8d6cadfdf595e2474249379f087c1fb4b237bb02a"
+        }
+      ]
+    },
+    {
+      "id": "https/albipolska.pl/memo-cichodzwieki-cz-2",
+      "title": "Memory logopedyczne – Cichodźwięki cz. 2",
+      "number": "4035",
+      "pageUrl": "https://www.czytajzalbikiem.pl/https/albipolska.pl/memo-cichodzwieki-cz-2",
+      "pageLastmod": "2026-09-07T10:31:09+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776429514/file/edee/2026/09/50300.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756982145308/file/edee/2025/09/50300_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776448108/file/edee/2026/09/50300_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4035_cichodzwieki_cz.2.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4035_cichodzwieki_cz.2.bnl",
+          "altUrls": [],
+          "size": 7808000,
+          "sha256": "a2e180a4db79eea5907cc0fc0c8008334155403d7795721b6fe66d3f720a436c",
+          "headSha256": "b4d7193742e80ca693387e9b2f5d593c7605dcc709fb4405ffd47c3a89ed3ef0",
+          "prefixSha256": "838751489bbb309391ae1a8047a3737b8f6a3f65e1713721efe5ed048dfcbeb6"
+        }
+      ]
+    },
+    {
+      "id": "https/albipolska.pl/tolki-human-body-en",
+      "title": "Tolki - Human body - Wersja angielska",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/https/albipolska.pl/tolki-human-body-en",
+      "pageLastmod": "2025-10-31T14:52:37+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734526484796/file/edee/2024/12/61532_3.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1734526641670/file/edee/2024/12/50625_2-20241218-135721.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734526640835/file/edee/2024/12/50625_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "human_body_3841-20241218-135836.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/human_body_3841-20241218-135836.bnl",
+          "altUrls": [],
+          "size": 133937664,
+          "sha256": "4f027e6ee561a372670c9bdc7c00fa9deec98362a0e352015ba68675f523d944",
+          "headSha256": "210764b9658ce91a3a2cc0dd863a59b54a6455570905b9a9ee9f20390f981227",
+          "prefixSha256": "970fdc46420b84ede0a101ca71e4277ba411d3c4fdad91889b35b6206ba7cf29"
+        }
+      ]
+    },
+    {
+      "id": "https/albipolska.pl/tolki-zestaw-human-body-en",
+      "title": "Tolki Zestaw z piórem Human Body EN",
+      "number": "3841",
+      "pageUrl": "https://www.czytajzalbikiem.pl/https/albipolska.pl/tolki-zestaw-human-body-en",
+      "pageLastmod": "2025-10-31T14:52:17+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734525969813/file/edee/2024/12/61532-20241218-134609.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1734525988252/file/edee/2024/12/61532_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734525989267/file/edee/2024/12/61532_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734525989828/file/edee/2024/12/61532_6.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734525987036/file/edee/2024/12/50625_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "human_body_3841.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/human_body_3841.bnl",
+          "altUrls": [],
+          "size": 133937664,
+          "sha256": "4f027e6ee561a372670c9bdc7c00fa9deec98362a0e352015ba68675f523d944",
+          "headSha256": "210764b9658ce91a3a2cc0dd863a59b54a6455570905b9a9ee9f20390f981227",
+          "prefixSha256": "970fdc46420b84ede0a101ca71e4277ba411d3c4fdad91889b35b6206ba7cf29"
+        }
+      ]
+    },
+    {
+      "id": "https/albipolska.pl/zestaw-elementarz-przedszkolaka",
+      "title": "Elementarz przedszkolaka – zestaw z piórem",
+      "number": "4019",
+      "pageUrl": "https://www.czytajzalbikiem.pl/https/albipolska.pl/zestaw-elementarz-przedszkolaka",
+      "pageLastmod": "2026-03-02T09:33:22+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1742208651565/file/edee/2025/03/54292.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1742209102881/file/edee/2025/03/54292_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209106099/file/edee/2025/03/54292_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209122425/file/edee/2025/03/54292_8.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209111522/file/edee/2025/03/54292_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209116473/file/edee/2025/03/54292_6.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209121425/file/edee/2025/03/54292_7.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209099709/file/edee/2025/03/54292_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4019_elementarz_przedszkolaka-20260302-103203.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/03/4019_elementarz_przedszkolaka-20260302-103203.bnl",
+          "altUrls": [],
+          "size": 148827648,
+          "sha256": "9516553628d4e7420908cfd1617ec88f5dd331128cadba4eac99b9f588df5b02",
+          "headSha256": "218a93f413c36ad3eb3717df332ea70cfc12073d3cd3ec73f0728cb89eb6f77a",
+          "prefixSha256": "8a926c9d4d2904f6a1a0e8f9729cc7522c903344259c9044c7031fe052b1b3af"
+        }
+      ]
+    },
+    {
+      "id": "instrumenty-muzyczne",
+      "title": "Instrumenty muzyczne",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/instrumenty-muzyczne",
+      "pageLastmod": "2025-10-31T14:33:30+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1729247463190/file/edee/2024/10/71568.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1729247473313/file/edee/2024/10/71568_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330079379/file/edee/edeeshop/albi-pl/product/galerie/71568/71568_1-20190205-114334.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "pianino_i_bebenki.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/71568/pianino_i_bebenki.bnl",
+          "altUrls": [],
+          "size": 57203200,
+          "sha256": "baa43cc0a5362f3c034abeefd06f16ac99ca0cb990ef21d9fe08da4cab1757db",
+          "headSha256": "c367380fe66b9124cf5d084798f5a0a8c9079463a828a3b326ba863533c6d59d",
+          "prefixSha256": "2878b29f4db0906baa04a750d34b7d8fc23b291fc3c9a91ac81e128012dcfa70"
+        }
+      ]
+    },
+    {
+      "id": "jesien",
+      "title": "Jesień",
+      "number": "3342",
+      "pageUrl": "https://www.czytajzalbikiem.pl/jesien",
+      "pageLastmod": "2025-10-31T14:22:49+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330171875/file/edee/edeeshop/albi-pl/product/hlavni-motiv/97894/97894.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330117669/file/edee/edeeshop/albi-pl/product/galerie/97894/97894_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330117943/file/edee/edeeshop/albi-pl/product/galerie/97894/97894_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330118480/file/edee/edeeshop/albi-pl/product/galerie/97894/97894_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330118273/file/edee/edeeshop/albi-pl/product/galerie/97894/97894_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "jesien_3342.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/97894/jesien_3342.bnl",
+          "altUrls": [],
+          "size": 38447104,
+          "sha256": "7f65115d06b1483b37eb0eb5a2e645f731a717e804230b1a67f317b94175d38f",
+          "headSha256": "cfd623cff49b4cb88f801ff982258c42154aed813c89fa9ded72bb4fba5dcc90",
+          "prefixSha256": "be6704b75c14d9269dc76c5e35e717d30b906925780ef07c492b29879c09f8b7"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-angielski",
+      "title": "Język angielski",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/jezyk-angielski",
+      "pageLastmod": "2025-10-31T14:34:44+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330161605/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72308/72308-20220920-150641.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330091456/file/edee/edeeshop/albi-pl/product/galerie/72308/72308_1-20220920-150649.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330092082/file/edee/edeeshop/albi-pl/product/galerie/72308/72308_2-20220920-150656.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330093096/file/edee/edeeshop/albi-pl/product/galerie/72308/72308_4-20220920-150707.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330092716/file/edee/edeeshop/albi-pl/product/galerie/72308/72308_3-20220920-150701.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "jezyk-angielski_1994-20240415-120509.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/72308/jezyk-angielski_1994-20240415-120509.bnl",
+          "altUrls": [],
+          "size": 85136384,
+          "sha256": "7c6bc6bb08db35bd7aaf3f5ab5c09a8aa6794628f0192323305eecefa948c564",
+          "headSha256": "fe09a194b884f9651ab7854da8c26e05d5c6a123a1f83a5801ef5a7d97b1de53",
+          "prefixSha256": "7304e08a8a3de6bf0484ca0e0cbd27d4689d6b9715d96a21d322a7f7b4609208"
+        }
+      ]
+    },
+    {
+      "id": "juz-wiem-jak",
+      "title": "Już wiem jak",
+      "number": "3324",
+      "pageUrl": "https://www.czytajzalbikiem.pl/juz-wiem-jak",
+      "pageLastmod": "2026-05-07T07:32:45+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330133154/file/edee/edeeshop/albi-pl/product/hlavni-motiv/19565/19565-20220913-131137.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330018826/file/edee/edeeshop/albi-pl/product/galerie/19565/19565_1-20220913-131151.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330019309/file/edee/edeeshop/albi-pl/product/galerie/19565/19565_2-20220913-131157.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330019807/file/edee/edeeshop/albi-pl/product/galerie/19565/19565_3-20220913-131202.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330020268/file/edee/edeeshop/albi-pl/product/galerie/19565/19565_4-20220913-131207.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330020674/file/edee/edeeshop/albi-pl/product/galerie/19565/19565_5-20220913-131213.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "juz-wiem-jak_3324.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/05/juz-wiem-jak_3324.bnl",
+          "altUrls": [],
+          "size": 185334784,
+          "sha256": "2a789e9c8cff8574d0306f27c985d0392101502bd3e85fef3a68ef8fe203179f",
+          "headSha256": "ef59988ff5f8e6a259f96ace61c9444613e5af363a4f386cb50e37a2a37bf5c2",
+          "prefixSha256": "baf0757121d9ffdd5ec7912e02dba4e0d53aa80c8395170a3b6d56ce952ee1d8"
+        }
+      ]
+    },
+    {
+      "id": "kalendarz-adwentowy",
+      "title": "Kalendarz adwentowy",
+      "number": "3838",
+      "pageUrl": "https://www.czytajzalbikiem.pl/kalendarz-adwentowy",
+      "pageLastmod": "2025-10-31T14:49:32+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1727955227585/file/edee/2024/10/57561-20241003-133347.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1727955265618/file/edee/2024/10/57561_1-20241003-133425.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1727955266968/file/edee/2024/10/57561_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1727955268023/file/edee/2024/10/57561_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "3838_kalendarz_adwentowy.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/3838_kalendarz_adwentowy.bnl",
+          "altUrls": [],
+          "size": 27862016,
+          "sha256": "5bd93796a4472461bcd5496a146080b70d1f4f6038124a497f90a32eb05e8451",
+          "headSha256": "7b860cb7871f12b2870db7b09818217d08166a51401a0270349e2be397f751a6",
+          "prefixSha256": "1f1cfa348b24ff98890cd1287f18340cfc21af31e3336969e9407eee75327c81"
+        }
+      ]
+    },
+    {
+      "id": "koledy",
+      "title": "Kolędy",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/koledy",
+      "pageLastmod": "2025-10-31T14:13:12+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330154145/file/edee/edeeshop/albi-pl/product/hlavni-motiv/70012/70012.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330078150/file/edee/edeeshop/albi-pl/product/galerie/70012/70012_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330078353/file/edee/edeeshop/albi-pl/product/galerie/70012/70012_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330078560/file/edee/edeeshop/albi-pl/product/galerie/70012/70012_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330078935/file/edee/edeeshop/albi-pl/product/galerie/70012/70012_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330078754/file/edee/edeeshop/albi-pl/product/galerie/70012/70012_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "koledy_3556-20231206-082441.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/70012/koledy_3556-20231206-082441.bnl",
+          "altUrls": [],
+          "size": 47054848,
+          "sha256": "b62fb642a0da54fef980e18953106bb3c499733dfc8d318be09dae4c6f447ac1",
+          "headSha256": "b0cb09f96d12b612635a0f8ee5912953370a0e47b4bb5bdf6e8014525b558d72",
+          "prefixSha256": "f1f0f847ec5f393a6fc5915a75b5464fa5a6f4ec4678bf648fbac923de8c5907"
+        }
+      ]
+    },
+    {
+      "id": "krecikowe-opowiastki",
+      "title": "Krecikowe opowiastki",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/krecikowe-opowiastki",
+      "pageLastmod": "2025-10-31T14:51:12+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1730904170237/file/edee/2024/11/87638.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1730904270240/file/edee/2024/11/87638_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1730904268761/file/edee/2024/11/87638_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1730904267107/file/edee/2024/11/87638_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1730904265242/file/edee/2024/11/87638_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "krecikowe-opowiastki.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/02/krecikowe-opowiastki.bnl",
+          "altUrls": [],
+          "size": 13540352,
+          "sha256": "ca8307d0b958ed9c1614f4fac4a62c0f25e8280e7228829f8aff66cb5195b225",
+          "headSha256": "3769bbd8b42aa437d142a1218cca80876441aeae8084c0f61895b6612c0fe599",
+          "prefixSha256": "c0a5c48995d7862d67d4c7bf0aa23716b0e40232ebf9d18beb90f87daaae3714"
+        }
+      ]
+    },
+    {
+      "id": "ksiaka-pierwsza-pomoc-z-bohaterskimi",
+      "title": "Pierwsza pomoc z Bohaterskimi",
+      "number": "4004",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiaka-pierwsza-pomoc-z-bohaterskimi",
+      "pageLastmod": "2025-10-31T14:56:55+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1746002796482/file/edee/2025/04/54981.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1746002869270/file/edee/2025/04/54981_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746002874452/file/edee/2025/04/54981_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746002864779/file/edee/2025/04/54981_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746002879353/file/edee/2025/04/54981_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746002861155/file/edee/2025/04/54981_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4004_pierwsza_pomoc_z_bohaterskimi.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/07/4004_pierwsza_pomoc_z_bohaterskimi.bnl",
+          "altUrls": [],
+          "size": 83687936,
+          "sha256": "f9d0b90427e88b92d6d63cae269316495e3e2a03697eeae5ac27a14fd766bb50",
+          "headSha256": "6fc70ef5ced673ac90036e6b9f2ead256cf50bffb83725d19544687565751303",
+          "prefixSha256": "b7dbf5b879ae7cc33bee70bd856e0cf579ecdb6f6f756f45997aafeed85c0996"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-czlowiek-i-przyroda",
+      "title": "Człowiek i przyroda",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-czlowiek-i-przyroda",
+      "pageLastmod": "2025-10-31T14:26:50+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330138502/file/edee/edeeshop/albi-pl/product/hlavni-motiv/28452/28452-20220920-150236.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330033051/file/edee/edeeshop/albi-pl/product/galerie/28452/28452_1-20220920-150247.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330033509/file/edee/edeeshop/albi-pl/product/galerie/28452/28452_2-20220920-150253.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330034773/file/edee/edeeshop/albi-pl/product/galerie/28452/28452_4-20220920-150303.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330034149/file/edee/edeeshop/albi-pl/product/galerie/28452/28452_3-20220920-150258.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "czlowiek-i-przyroda_3021-1.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/28452/czlowiek-i-przyroda_3021-1.bnl",
+          "altUrls": [],
+          "size": 126877184,
+          "sha256": "0edc3c108de2aa8fe1205af9c39e83a975f219a898dd5993be601cf9189beae9",
+          "headSha256": "5edd6da083244592828ca931c83825d76537c069ed1659d62c01f818e2b244fc",
+          "prefixSha256": "1f6542044c668b5cdd9d52f5175931aa42ebe19a55dc233bc56dc15276339898"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-dudnia-bebny.-interaktywna-pomoc-logopedyczna-3",
+      "title": "Dudnią bębny. Interaktywna pomoc logopedyczna",
+      "number": "4051",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-dudnia-bebny.-interaktywna-pomoc-logopedyczna-3",
+      "pageLastmod": "2026-02-20T12:50:45+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1766061153236/file/edee/2025/12/37310.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1766061226065/file/edee/2025/12/37310_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1766061221106/file/edee/2025/12/37310_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1766061215371/file/edee/2025/12/37310_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1766061210192/file/edee/2025/12/37310_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1766061206853/file/edee/2025/12/37310_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4051_dudnia-bebny.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/12/4051_dudnia-bebny.bnl",
+          "altUrls": [],
+          "size": 122002432,
+          "sha256": "ff77bc0fd4cf083b5fa52af5445fb0f3781b4bb995c0d1e254ed1968aba61c7e",
+          "headSha256": "6fa54d8bb1cd2b763ea8928e8e5d7f96b036037c654dedb6ebc5df9545099dcb",
+          "prefixSha256": "aab1c299ed24e01b840e09c3321a9584a9f20423fe6a41fbe3c9867296a50240"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-elementarz-przedszkolaka",
+      "title": "Elementarz przedszkolaka",
+      "number": "4019",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-elementarz-przedszkolaka",
+      "pageLastmod": "2026-05-05T10:22:45+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1742209912255/file/edee/2025/03/54299.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1742209963535/file/edee/2025/03/54299_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209968374/file/edee/2025/03/54299_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209973256/file/edee/2025/03/54299_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209958674/file/edee/2025/03/54299_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1742209955051/file/edee/2025/03/54299_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4019_elementarz_przedszkolaka.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/03/4019_elementarz_przedszkolaka.bnl",
+          "altUrls": [],
+          "size": 148827648,
+          "sha256": "9516553628d4e7420908cfd1617ec88f5dd331128cadba4eac99b9f588df5b02",
+          "headSha256": "218a93f413c36ad3eb3717df332ea70cfc12073d3cd3ec73f0728cb89eb6f77a",
+          "prefixSha256": "8a926c9d4d2904f6a1a0e8f9729cc7522c903344259c9044c7031fe052b1b3af"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-konie-i-jednorozce-3",
+      "title": "Konie i jednorożce",
+      "number": "4045",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-konie-i-jednorozce-3",
+      "pageLastmod": "2025-12-18T10:28:13+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1756985051993/file/edee/2025/09/52459.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756985107378/file/edee/2025/09/52459_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1756985095411/file/edee/2025/09/52459_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1756985102035/file/edee/2025/09/52459_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1756985089336/file/edee/2025/09/52459_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1756985085988/file/edee/2025/09/52459_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4045_konie_i-_jednorozce.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4045_konie_i-_jednorozce.bnl",
+          "altUrls": [],
+          "size": 85360640,
+          "sha256": "9c457566b8e32f9ba1c87900f7c7393e1dfb4257797d50770a2a50db81314658",
+          "headSha256": "07b1285b284a4fd14ad41060f65533d357e4838d7094b2d63f631b0573c70356",
+          "prefixSha256": "c6ea9bf657e757f01c4ee2add52e660199bb9d04d3eb0dd8fd55372b1ad24716"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-mitologia",
+      "title": "Mitologia grecka",
+      "number": "4014",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-mitologia",
+      "pageLastmod": "2025-10-31T14:55:52+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1743672024300/file/edee/2025/04/64557.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1743672062112/file/edee/2025/04/64557_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672057360/file/edee/2025/04/64557_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672052525/file/edee/2025/04/64557_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672047875/file/edee/2025/04/64557_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672044658/file/edee/2025/04/64557_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4014_mitologia_grecka-20250514-143308.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/05/4014_mitologia_grecka-20250514-143308.bnl",
+          "altUrls": [],
+          "size": 227290112,
+          "sha256": "f8845ea84570343d3bf094d1d718663eaeb276ef8314697764a4d635ae06ea82",
+          "headSha256": "a418ee103d0ce2a785efd30e976ec1f2437ac0a282b082f1af06071686e5b29c",
+          "prefixSha256": "37e8280eb556ff4217cb7b4a27698b4f965c45c6fdbef10198faa1f6b294aef5"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-polska",
+      "title": "Polska",
+      "number": "4067",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-polska",
+      "pageLastmod": "2026-09-16T11:58:39+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1772538324825/file/edee/2026/03/64562.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1772538366508/file/edee/2026/03/64562_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1772538374354/file/edee/2026/03/64562_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1772538357119/file/edee/2026/03/64562_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1772538380541/file/edee/2026/03/64562_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4067_polska.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/02/4067_polska.bnl",
+          "altUrls": [],
+          "size": 221910528,
+          "sha256": "59dc950581c32d4887bcb787b2ec223387f84686f5d9f9eb5590008f33416929",
+          "headSha256": "987cab2ba8c02040192057dbf16e859cde82c61074cd2767a9ca1f79120c25ca",
+          "prefixSha256": "5856f914484406158b27558f389bce2ac51ef431a53e622777e3f3d8e69f4fc7"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-swiat-pelen-dzwiekow",
+      "title": "Świat pełen dźwięków",
+      "number": "4017",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-swiat-pelen-dzwiekow",
+      "pageLastmod": "2025-10-31T14:57:10+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1746174743635/file/edee/2025/05/54300.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1746174805285/file/edee/2025/05/54300_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746174795852/file/edee/2025/05/54300_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746174800611/file/edee/2025/05/54300_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746174791170/file/edee/2025/05/54300_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1746174786203/file/edee/2025/05/54300_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4017_swiat_pelen_dzwiekow.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4017_swiat_pelen_dzwiekow.bnl",
+          "altUrls": [],
+          "size": 162976768,
+          "sha256": "a6c4504b1a85f694715874df4a6bd78c3cd009fadcf04cf14ba388cbf70a2dab",
+          "headSha256": "f74a41e5df046218a14a78d4b012736d66145ff95e6fd040d9ade507c30a78b1",
+          "prefixSha256": "54fedfcac4b068a4e31827362e2e8d96bbd0d9c58cdd355f1c9ff1f86c16dda3"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-szkola-pelna-ortografii",
+      "title": "Szkoła pełna ortografii",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-szkola-pelna-ortografii",
+      "pageLastmod": "2026-09-16T11:59:14+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1771591570685/file/edee/2026/02/bez-tytulu.png",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1771591684325/file/edee/2026/02/1-20260220-134804.png",
+        "https://www.czytajzalbikiem.pl/ver/1771591716761/file/edee/2026/02/2-20260220-134836.png",
+        "https://www.czytajzalbikiem.pl/ver/1771591685514/file/edee/2026/02/bez-tytulu-20260220-134805.png"
+      ],
+      "files": [
+        {
+          "fileName": "1770634713-4050_szkola-pelna-ortografii.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/02/1770634713-4050_szkola-pelna-ortografii.bnl",
+          "altUrls": [],
+          "size": 189751296,
+          "sha256": "6b3a84b3dc5f2f615b53b20f54bcba6de250f326d2381211aa0172816a3b1cbc",
+          "headSha256": "342cfe7bace6a07a81017cdf841cc3376bd07ac54ef483ce8bc20cb704cad49f",
+          "prefixSha256": "cd75789c59bf3091a268e919ada708d696e904869d3296839ffef53135415d10"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-tajemnice-morz-i-oceanow",
+      "title": "Tajemnice mórz i oceanów",
+      "number": "4072",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-tajemnice-morz-i-oceanow",
+      "pageLastmod": "2026-09-16T12:03:53+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1773046014635/file/edee/2026/03/52468.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1773046113849/file/edee/2026/03/52468_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1773046106736/file/edee/2026/03/52468_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1773046110313/file/edee/2026/03/52468_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1773046099752/file/edee/2026/03/52468_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4072_tajemnice_morz_i_oceanow.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/03/4072_tajemnice_morz_i_oceanow.bnl",
+          "altUrls": [],
+          "size": 163607040,
+          "sha256": "8d9028afa00c671448e0d535e848780af877b1e5f45f180f75319168893eda32",
+          "headSha256": "d9a1081a83ec54da148da6aed164cad93e6eeb6649adb209d8a15712c5a3214a",
+          "prefixSha256": "25dc3d283c64dbd79e7dd229800c71044207f4f3e6c10ccfdfd8d4b1efe16a3b"
+        }
+      ]
+    },
+    {
+      "id": "ksiazka-wszechswiat",
+      "title": "Wszechświat",
+      "number": "3034",
+      "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-wszechswiat",
+      "pageLastmod": "2025-11-06T13:08:19+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330137341/file/edee/edeeshop/albi-pl/product/hlavni-motiv/28132/28132-20220913-133935.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330029891/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_1-20220913-133953.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330030280/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_2-20220913-133959.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330030735/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_3-20220913-134005.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330031773/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330031318/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_4-20220913-134011.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330032323/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_7.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330032052/file/edee/edeeshop/albi-pl/product/galerie/28132/28132_6.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wszechswiat-ksiazka_3034.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/11/wszechswiat-ksiazka_3034.bnl",
+          "altUrls": [],
+          "size": 194066944,
+          "sha256": "a3064e2d9510feb8c6852d89f3092df31505c12ba16d92b9c097eedd4d2804d9",
+          "headSha256": "5f12f0d4fcbcd37cce1cfa0f566c4abf95d107c07bbca7dc99378bb53d9116bf",
+          "prefixSha256": "e4b28faf88b4ea29bd9e8c51e14758ef36d09307ca081d87a027884efb896c45"
+        }
+      ]
+    },
+    {
+      "id": "lato",
+      "title": "Lato",
+      "number": "3388",
+      "pageUrl": "https://www.czytajzalbikiem.pl/lato",
+      "pageLastmod": "2025-10-31T14:44:11+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330173267/file/edee/edeeshop/albi-pl/product/hlavni-motiv/98801/98801.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330121727/file/edee/edeeshop/albi-pl/product/galerie/98801/98801_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330121960/file/edee/edeeshop/albi-pl/product/galerie/98801/98801_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330122478/file/edee/edeeshop/albi-pl/product/galerie/98801/98801_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330122206/file/edee/edeeshop/albi-pl/product/galerie/98801/98801_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "lato_3388.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/98801/lato_3388.bnl",
+          "altUrls": [],
+          "size": 39462400,
+          "sha256": "beedb93315791b4d81995f2c00fbac76214028c0a1c90f3ad0c3358c028ab632",
+          "headSha256": "87eca2c3b16c6078738b89519ffe0678a004752f6e078fbfab2b6b9621aaa727",
+          "prefixSha256": "fc0380687e92e19090047c10c89b7be8e51b8e107c2fac6b02e48bf9680ce9df"
+        }
+      ]
+    },
+    {
+      "id": "legendy",
+      "title": "Legendy",
+      "number": "3561",
+      "pageUrl": "https://www.czytajzalbikiem.pl/legendy",
+      "pageLastmod": "2025-10-31T14:32:37+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330150682/file/edee/edeeshop/albi-pl/product/hlavni-motiv/64007/64007.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330071829/file/edee/edeeshop/albi-pl/product/galerie/64007/64007_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330072042/file/edee/edeeshop/albi-pl/product/galerie/64007/64007_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330072488/file/edee/edeeshop/albi-pl/product/galerie/64007/64007_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330072257/file/edee/edeeshop/albi-pl/product/galerie/64007/64007_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "legendy_3561.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/64007/legendy_3561.bnl",
+          "altUrls": [],
+          "size": 122974720,
+          "sha256": "64411ae40d6840dc60c4c11bfe0a627eca2085c0b6afeafaa02d66704f6f58fe",
+          "headSha256": "70abf6e1385df602172aa7cadf4d822e462d7753600b441c1c4d813f30eb7093",
+          "prefixSha256": "1bc02ad12f7758b12aed3ff31edcd6df377b9dde17f3b9369704a12b05c44e8e"
+        }
+      ]
+    },
+    {
+      "id": "lekarze",
+      "title": "Lekarze",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/lekarze",
+      "pageLastmod": "2025-10-31T14:30:12+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330144794/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34550/34550-20220913-141127.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330053134/file/edee/edeeshop/albi-pl/product/galerie/34550/34550_1-20220913-141135.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330053477/file/edee/edeeshop/albi-pl/product/galerie/34550/34550_2-20220913-141141.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330054529/file/edee/edeeshop/albi-pl/product/galerie/34550/34550_4-20220913-141154.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330053902/file/edee/edeeshop/albi-pl/product/galerie/34550/34550_3-20220913-141147.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "lekarze.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34550/lekarze.bnl",
+          "altUrls": [],
+          "size": 73907712,
+          "sha256": "0e4998cc3c5fa484acff1fab31598ab3fd3ec5565d93585f84e429098f59ef8f",
+          "headSha256": "d2599a595d24c237b70b6000f4fe2b2d4c1250084f80f45f5f04f582f9e8d31f",
+          "prefixSha256": "b24078233e49c4d157052efda5a01b7d196f0d5a1d0430bbe8eb29fd3751d838"
+        }
+      ]
+    },
+    {
+      "id": "mapa-swiata-dla-dzieci",
+      "title": "Mapa świata dla dzieci",
+      "number": "4023",
+      "pageUrl": "https://www.czytajzalbikiem.pl/mapa-swiata-dla-dzieci",
+      "pageLastmod": "2026-05-05T08:42:27+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1743672545472/file/edee/2025/04/54298-.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1743672594100/file/edee/2025/04/54298_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672589821/file/edee/2025/04/54298_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1743672586535/file/edee/2025/04/54298_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4023_mapa-swiata-dla-dzieci.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/05/4023_mapa-swiata-dla-dzieci.bnl",
+          "altUrls": [],
+          "size": 145287680,
+          "sha256": "d8263247cd85fb0b98948e52902f00d35b229e0865f7742204a3eafd8805254f",
+          "headSha256": "ef11056e81e06574286437ed15aad0b8205802a87c93554c052741f9a1b026f3",
+          "prefixSha256": "afc29b37c2c1a6de9194eefefe1074e8080a5c5b06ab56590ac41dad74dc939d"
+        }
+      ]
+    },
+    {
+      "id": "matematyka-wokol-nas",
+      "title": "Matematyka wokół nas",
+      "number": "4087",
+      "pageUrl": "https://www.czytajzalbikiem.pl/matematyka-wokol-nas",
+      "pageLastmod": "2026-08-21T13:35:48+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1787319189456/file/edee/2026/08/37044-20260821-153309.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1787319244554/file/edee/2026/08/37044_5-20260821-153404.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1787319236944/file/edee/2026/08/37044_3-20260821-153356.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1787319240726/file/edee/2026/08/37044_4-20260821-153400.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1787319228954/file/edee/2026/08/37044_1-20260821-153348.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1787319232795/file/edee/2026/08/37044_2-20260821-153352.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4087_matematyka-wokol-nas.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/08/4087_matematyka-wokol-nas.bnl",
+          "altUrls": [],
+          "size": 152404480,
+          "sha256": "f013159bc8544fbffcc47de913a60c5627d5d9e432c8cb1fad9ca5358d82e14a",
+          "headSha256": "90ac354c3653e4bc71ddc38811a65871949c9ad23373e22c25ecdc71bc97b158",
+          "prefixSha256": "8d21e15da144f1abfacf24f1ec9b3d4784eeee7decbe3ddf8000d5fe3173ed18"
+        }
+      ]
+    },
+    {
+      "id": "memo-dzwieki-wokol-nas",
+      "title": "Memory Dźwięki wokół nas",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-dzwieki-wokol-nas",
+      "pageLastmod": "2026-09-07T10:55:10+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788778506734/file/edee/2026/09/17327.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330017220/file/edee/edeeshop/albi-pl/product/galerie/17327/17327_2-20220922-142911.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776813480/file/edee/2026/09/17327_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "dzwieki-wokol-nas-2949.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17327/dzwieki-wokol-nas-2949.bnl",
+          "altUrls": [],
+          "size": 6749184,
+          "sha256": "0ebf9a457a84b82fea4a353579a9f9fe95c5cc6391d92af98b6fef61c1aa297c",
+          "headSha256": "bce09dd8358bd67237226d512fd9e31133c9ecd104d14ffca5efdda95bc46dc2",
+          "prefixSha256": "d874cd9c96118785c8ba4fdb4f3e5639d2504574b4940d79e6ab340cc95c1fb0"
+        }
+      ]
+    },
+    {
+      "id": "memo-instrumenty-muzyczne",
+      "title": "Memory Instrumenty muzyczne",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-instrumenty-muzyczne",
+      "pageLastmod": "2026-09-07T10:35:09+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776770338/file/edee/2026/09/17321.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330015779/file/edee/edeeshop/albi-pl/product/galerie/17321/17321_2-20220922-142620.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776778075/file/edee/2026/09/17321_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "instrumenty-muzyczne-2551.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17321/instrumenty-muzyczne-2551.bnl",
+          "altUrls": [],
+          "size": 6062592,
+          "sha256": "6cd980cc7b0f96ab5323b6f3f224312b1daef507427647a2b221293d28ec1cc3",
+          "headSha256": "3f78abe008e3386f2f02b85600b7ec6287c1a80ebb4222de16b825f5dcf57734",
+          "prefixSha256": "b4f20daa9d5dab1ed58d65f3799ffc5fe3a44744effa9211d5b7f50720d9d5bd"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-cichodzwieki-cz.-1",
+      "title": "Memory logopedyczne – Cichodźwięki cz. 1",
+      "number": "4034",
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-cichodzwieki-cz.-1",
+      "pageLastmod": "2026-09-07T10:31:34+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776471247/file/edee/2026/09/50301.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756980582867/file/edee/2025/09/50301_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776489887/file/edee/2026/09/50301_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4034_cichodzwieki_cz.1.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4034_cichodzwieki_cz.1.bnl",
+          "altUrls": [],
+          "size": 8142336,
+          "sha256": "6865e94f3331a50cb7c3de4e1c512f3d0e67bffb98fda3b95469efd69ba5f0ac",
+          "headSha256": "62fae9e8555ebb2a83f6938e038605ae9619c7b9ab86b44a0379d183dbfedb5f",
+          "prefixSha256": "063bc3a963d59d3f1e4b6ec88e22a7a1b08e53571cee7ac7df90b80ce43c73c2"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-rykodzwieki",
+      "title": "Memory logopedyczne – Rykodźwięki",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-rykodzwieki",
+      "pageLastmod": "2026-09-07T10:45:29+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785845120671/file/edee/2026/08/80828.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1785845194966/file/edee/2026/08/80828_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785845191220/file/edee/2026/08/80828_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1784548306-4110_rykodzwieki.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/08/1784548306-4110_rykodzwieki.bnl",
+          "altUrls": [],
+          "size": 9933824,
+          "sha256": "66adb3f949f872cf484987d1eef5ce5f694b739d3dc640a31ab89a28992781e4",
+          "headSha256": "b7d3f90f3d4a1423620b0f7956ad18c9bd3d0e484be8746bdd31bfc393167571",
+          "prefixSha256": "9d724822968e2643adcc7db3048728833fad93223444116c9f6dabc5eaaf70e5"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-sykodzwieki-cz.-1",
+      "title": "Memory logopedyczne – Sykodźwięki cz. 1",
+      "number": "4026",
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-sykodzwieki-cz.-1",
+      "pageLastmod": "2026-09-07T10:32:22+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776567455/file/edee/2026/09/50307.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756978564278/file/edee/2025/09/50307_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776591612/file/edee/2026/09/50307_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4026_sykodzwieki_cz.1.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4026_sykodzwieki_cz.1.bnl",
+          "altUrls": [],
+          "size": 7925248,
+          "sha256": "c84fa780aa995b2109f194ad68ddc33d4ae5b24364451ede73851dd24dfe8d5a",
+          "headSha256": "9cf232b022a2833ff0ee7efff5b25caaf149e36087ac4be63a62a7e390e3a859",
+          "prefixSha256": "c8bf4e687e7d5c0faf67410226f67bdef8e4995afdc09b9ab025b67282faac44"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-sykodzwieki-cz.-2",
+      "title": "Memory logopedyczne – Sykodźwięki cz. 2",
+      "number": "4027",
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-sykodzwieki-cz.-2",
+      "pageLastmod": "2026-09-07T10:31:59+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776526721/file/edee/2026/09/50306.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756980308762/file/edee/2025/09/50306_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776540189/file/edee/2026/09/50306_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4027_sykodzwieki_cz.2.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4027_sykodzwieki_cz.2.bnl",
+          "altUrls": [],
+          "size": 8002048,
+          "sha256": "785b3e97dea4fb426bcaa487478440a1e716bfb55e96231c51666cd2574c60be",
+          "headSha256": "7eca154e56abf165ce85fe5bfb76f21ab8dcb446744bd330b65cafc41463d6aa",
+          "prefixSha256": "6af80a4f476ec321c5092fa6c8eada644dc39aa77dac6ac27983e5d21720e71b"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-szumodzwieki-cz.-1",
+      "title": "Memory logopedyczne – Szumodźwięki cz. 1",
+      "number": "4028",
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-szumodzwieki-cz.-1",
+      "pageLastmod": "2026-09-07T10:33:11+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776657281/file/edee/2026/09/50304.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756976970438/file/edee/2025/09/50304_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776669444/file/edee/2026/09/50304_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4028_szumodzwieki_cz.1.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/09/4028_szumodzwieki_cz.1.bnl",
+          "altUrls": [],
+          "size": 7704064,
+          "sha256": "fd7796bb65467936721e5fb28899bbbe482c1d28c2161e2ab9e747d15c725472",
+          "headSha256": "1028616efa57eb0fce14e4f87ff7fdf76591a484502865082b6d8478dda94118",
+          "prefixSha256": "b76b403fe77b560c3deb83e8563457553ffb789a14dca7af8998bcd6f7165c41"
+        }
+      ]
+    },
+    {
+      "id": "memo-logopedyczne-szumodzwieki-cz.-2",
+      "title": "Memory logopedyczne – Szumodźwięki cz. 2",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-szumodzwieki-cz.-2",
+      "pageLastmod": "2026-09-07T10:32:48+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776618355/file/edee/2026/09/50302.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1756978323868/file/edee/2025/09/50302_2-20250904-113203.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1758793423-4029_szumodzwieki_cz-2.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/10/1758793423-4029_szumodzwieki_cz-2.bnl",
+          "altUrls": [],
+          "size": 25890816,
+          "sha256": "328b67afdbc349b557e858db0460c16572bd71d1b2195c14b2701e89770324c4",
+          "headSha256": "642cb68c83c23c6a6af502ce897177e31ea0a8d81e3ed48edac678bcdb3a098d",
+          "prefixSha256": "838f2e749f9fb3ccb6cef8fae6e19aeadbd8a1be53c3ecd8b8c9b932c11ff76d"
+        }
+      ]
+    },
+    {
+      "id": "memo-srodki-transportu",
+      "title": "Memory Środki transportu",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-srodki-transportu",
+      "pageLastmod": "2026-09-07T10:34:36+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776741038/file/edee/2026/09/17317.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330014698/file/edee/edeeshop/albi-pl/product/galerie/17317/17317_2-20220922-142725.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776748811/file/edee/2026/09/17317_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "srodki-transportu-2550.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17317/srodki-transportu-2550.bnl",
+          "altUrls": [],
+          "size": 6945280,
+          "sha256": "7d9ed46b77a0af5aca195d1a5d717bddecdff195a28d700c266fa2b32820b3ae",
+          "headSha256": "ebc67efa745cd01cc678d36509b189808be6f68440b3c08bc73e150c9ddb6a81",
+          "prefixSha256": "1264f4e2cb52e325161d0d232771765eba5974d10b1eea76061055bfccc1415e"
+        }
+      ]
+    },
+    {
+      "id": "memo-zwierzeta",
+      "title": "Memory Zwierzęta",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/memo-zwierzeta",
+      "pageLastmod": "2026-09-07T10:33:55+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788776689575/file/edee/2026/09/17314.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330013239/file/edee/edeeshop/albi-pl/product/galerie/17314/17314_2-20220913-131654.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788776699406/file/edee/2026/09/17314_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zwierzeta-2552.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17314/zwierzeta-2552.bnl",
+          "altUrls": [],
+          "size": 6978560,
+          "sha256": "6161cd3e6c1038859b3a49df28458cb462ae892f1085ef2bd2de862c710c8f83",
+          "headSha256": "a23d4796b1794ed88d2927d2ab8ddf41cb3484ef27fb1552bdc0d41fc692a1e0",
+          "prefixSha256": "a28c24136f2682f8b59235c540e9b05c79baaba896169bd106a627caf6c8a81a"
+        }
+      ]
+    },
+    {
+      "id": "miarka",
+      "title": "Rośnij z Albikiem",
+      "number": "3491",
+      "pageUrl": "https://www.czytajzalbikiem.pl/miarka",
+      "pageLastmod": "2025-10-31T13:55:42+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330133780/file/edee/edeeshop/albi-pl/product/hlavni-motiv/21602/21602.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330021921/file/edee/edeeshop/albi-pl/product/galerie/21602/21602_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330021498/file/edee/edeeshop/albi-pl/product/galerie/21602/21602_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "miarka_3491.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/21602/miarka_3491.bnl",
+          "altUrls": [],
+          "size": 15601664,
+          "sha256": "0724528f5e1ce55710e67e066d3a0f904c1b38a0c345177f1475c1ece091645d",
+          "headSha256": "ebec971f2d9b366cd15c9b7434df5966bdf50fe8b80d0de6429130cca8981f04",
+          "prefixSha256": "4a7f3a935c2f3ec7e9159ddaa028709db943ef557937ea03fd44e9b829dcc53d"
+        }
+      ]
+    },
+    {
+      "id": "miniksiazka-kolysanki",
+      "title": "Miniksiążka Kołysanki",
+      "number": "4069",
+      "pageUrl": "https://www.czytajzalbikiem.pl/miniksiazka-kolysanki",
+      "pageLastmod": "2026-08-21T11:04:25+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1776243128598/file/edee/2026/04/37041.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1776243203321/file/edee/2026/04/37041_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1776243191383/file/edee/2026/04/37041_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1776243198022/file/edee/2026/04/37041_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1776243184715/file/edee/2026/04/37041_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1776243181370/file/edee/2026/04/37041_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4069_kolysanki.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/08/4069_kolysanki.bnl",
+          "altUrls": [],
+          "size": 95247872,
+          "sha256": "8d786719010164254e0a24ac196d63eeedd8813a96e0329c665eed2c562c64aa",
+          "headSha256": "70a24128d7a4169b980a7b37f78e00892eff0ca6b4e91a6fc6637c65744970c5",
+          "prefixSha256": "f29443eba2f639ee494b5d686b28b4d1051e721f53bbf999363d8098cd1193a3"
+        }
+      ]
+    },
+    {
+      "id": "moj-pierwszy-elementarz",
+      "title": "Mój pierwszy elementarz",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/moj-pierwszy-elementarz",
+      "pageLastmod": "2026-06-01T08:02:00+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330155376/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72285/72285-20220321-160208.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330080427/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_1-20220321-160212.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330081068/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_2-20220321-160218.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330081684/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_3-20220321-160223.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330082519/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330082074/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_4-20220321-160229.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1763633859-moj-pierwszy-elementarz_2495-2025-11-20.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/06/1763633859-moj-pierwszy-elementarz_2495-2025-11-20.bnl",
+          "altUrls": [],
+          "size": 69166080,
+          "sha256": "6842b4299d20093d6a8cf843b580395f650052158a1178a01f279c9d34ae694a",
+          "headSha256": "adfb9f928b7b11cf4b8c5fd019e33ff7f2c23b15d2311f4074a2ec572aecf1a0",
+          "prefixSha256": "85bec702f35eb1fd167dfbdedb0fb08ae7554802237f84681ddf8e913e618dad"
+        }
+      ]
+    },
+    {
+      "id": "moje-pierwsze-cyferki",
+      "title": "Moje pierwsze cyferki",
+      "number": "3039",
+      "pageUrl": "https://www.czytajzalbikiem.pl/moje-pierwsze-cyferki",
+      "pageLastmod": "2025-10-31T13:56:41+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330136096/file/edee/edeeshop/albi-pl/product/hlavni-motiv/27596/27596-20220913-132814.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330026895/file/edee/edeeshop/albi-pl/product/galerie/27596/27596_1-20220913-132828.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330027324/file/edee/edeeshop/albi-pl/product/galerie/27596/27596_2-20220913-132832.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330028139/file/edee/edeeshop/albi-pl/product/galerie/27596/27596_4-20220913-132843.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330027754/file/edee/edeeshop/albi-pl/product/galerie/27596/27596_3-20220913-132838.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "moje-pierwsze-cyferki_3039.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/27596/moje-pierwsze-cyferki_3039.bnl",
+          "altUrls": [],
+          "size": 88954880,
+          "sha256": "88678e4d6878e16b8971ff6a6c6abd71609c71587e3cf78bb96af460f40ecb17",
+          "headSha256": "9bd0682c7eaa402fca4eb91967644e52085d1c853e9856c87a6ed866cad94133",
+          "prefixSha256": "5b5a46c6b76151d97670a0e4290e2e951be59dc521256cd7f3126dc9d15592ce"
+        }
+      ]
+    },
+    {
+      "id": "moje-pierwsze-kolory-i-ksztalty",
+      "title": "Moje pierwsze kolory i kształty",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/moje-pierwsze-kolory-i-ksztalty",
+      "pageLastmod": "2025-10-31T14:03:03+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330147686/file/edee/edeeshop/albi-pl/product/hlavni-motiv/46450/46450-20220913-134500.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330062698/file/edee/edeeshop/albi-pl/product/galerie/46450/46450_1-20220913-134511.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330063250/file/edee/edeeshop/albi-pl/product/galerie/46450/46450_2-20220913-134516.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330063828/file/edee/edeeshop/albi-pl/product/galerie/46450/46450_3-20220913-134521.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "kolory_i_ksztalty_3282-1-1.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/46450/kolory_i_ksztalty_3282-1-1.bnl",
+          "altUrls": [],
+          "size": 95075840,
+          "sha256": "9c8ffcb425d46502ec1fa30b00b9fd4c15735376abc0e5383ce6c9ad3f8017f1",
+          "headSha256": "a8aa9a64b84fc04912221c9295e708152f482c67d01fda0d369b7e0df97252db",
+          "prefixSha256": "5657a0f566fc77a4a4664e5b9aad61dff9ca6a57b329e51aad38bfbf909106be"
+        }
+      ]
+    },
+    {
+      "id": "moje-pierwsze-literki",
+      "title": "Moje pierwsze literki",
+      "number": "3655",
+      "pageUrl": "https://www.czytajzalbikiem.pl/moje-pierwsze-literki",
+      "pageLastmod": "2026-10-09T11:55:01+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330168052/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92256/92256.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330107757/file/edee/edeeshop/albi-pl/product/galerie/92256/92256_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330107966/file/edee/edeeshop/albi-pl/product/galerie/92256/92256_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330108415/file/edee/edeeshop/albi-pl/product/galerie/92256/92256_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330108193/file/edee/edeeshop/albi-pl/product/galerie/92256/92256_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "moje-pierwsze-literki-2_3655.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/10/moje-pierwsze-literki-2_3655.bnl",
+          "altUrls": [],
+          "size": 74802688,
+          "sha256": "97e76d3c46fc782cffc7ce7e6285fd27d7655d2f2c552fef8780a2cc4e1918d1",
+          "headSha256": "98061ba856e99426c16b5dc8ddc1fff1c4eb5482a81be0619555000daf83f3d8",
+          "prefixSha256": "9c2f4f18f1c4a8529e425135d5020c699d19b0a6ed8355eed30d965900a742fe"
+        }
+      ]
+    },
+    {
+      "id": "moje-pierwsze-literki-pierwsza-edycja",
+      "title": "Moje pierwsze literki (pierwsza edycja)",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/moje-pierwsze-literki-pierwsza-edycja",
+      "pageLastmod": "2025-10-31T14:49:46+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1728290587127/file/edee/2024/10/kc_moje-prvni-pismena_3d_zavrena_new_rgb.jpg",
+      "imageUrls": [],
+      "files": [
+        {
+          "fileName": "moje-pierwsze-literki_1-20241007-104811.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/10/moje-pierwsze-literki_1-20241007-104811.bnl",
+          "altUrls": [],
+          "size": 88434176,
+          "sha256": "75f54e8a6ab8622e70173167bf1568cc347718065f93fb39f3f1fa4dbf574358",
+          "headSha256": "c91f571d39376f3b4b93193d8cc1b9a95054415327ee68ab7c705539e50f7ab2",
+          "prefixSha256": "930ba5beec01af9d5856b735bd41cbbab6ec1c3b2aa9f4ac69f6b721c2d062f7"
+        }
+      ]
+    },
+    {
+      "id": "morskie-opowiesci",
+      "title": "Morskie opowieści",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/morskie-opowiesci",
+      "pageLastmod": "2025-10-31T14:48:24+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330135000/file/edee/edeeshop/albi-pl/product/hlavni-motiv/24261/24261.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330023885/file/edee/edeeshop/albi-pl/product/galerie/24261/24261_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330024081/file/edee/edeeshop/albi-pl/product/galerie/24261/24261_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330024570/file/edee/edeeshop/albi-pl/product/galerie/24261/24261_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330024339/file/edee/edeeshop/albi-pl/product/galerie/24261/24261_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "morskie-opowiesci_3495-1.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/24261/morskie-opowiesci_3495-1.bnl",
+          "altUrls": [],
+          "size": 79598592,
+          "sha256": "36f14544d884e0ebf38bfc1196c30aedd6ebaee6bd8b5e55ac8d3d38fb511d33",
+          "headSha256": "0847b71fd254fb0ca070343864f0f585a4810226b8603a1cbd4a2d0013e2ac11",
+          "prefixSha256": "ccbeeb2c20ec0b01c693cf4ff0163287235db9f33cee03890f1e6c8b8a7765f0"
+        }
+      ]
+    },
+    {
+      "id": "mowiace-naklejki",
+      "title": "Mówiące naklejki",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/mowiace-naklejki",
+      "pageLastmod": "2025-10-31T13:58:33+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1721732856269/file/edee/2024/07/34260.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1721732868760/file/edee/2024/07/34260_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1721732868275/file/edee/2024/07/34260_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "moviace_naklejki.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34260/moviace_naklejki.bnl",
+          "altUrls": [],
+          "size": 1819648,
+          "sha256": "a8406e90d9b24a046fe2e448a49579f4649e36ba93eee388b2758e8581207d80",
+          "headSha256": "9bafe61645df5cf608c8d674e522c9226214357914087da592e9815e808d7249",
+          "prefixSha256": "6f8f36f05c2f02ca6ebdd4745b6bc2e6c28af21df22a3f0f3e51622b42309bad"
+        }
+      ]
+    },
+    {
+      "id": "my-first-book-of-english-1-dawniej-my-first-book-of-colours",
+      "title": "My First Book of English 1(dawniej: My First Book of Colours)",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/my-first-book-of-english-1-dawniej-my-first-book-of-colours",
+      "pageLastmod": "2026-09-02T07:41:53+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788268329232/file/edee/2026/09/47433.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1788268361721/file/edee/2026/09/47433_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726567222732/file/edee/2024/09/57270_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726567223964/file/edee/2024/09/57270_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788334842427/file/edee/2026/09/47433_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1733911033-3842_my-first-book-of-english-1.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/09/1733911033-3842_my-first-book-of-english-1.bnl",
+          "altUrls": [],
+          "size": 13304320,
+          "sha256": "2a71ce99986a6922ba54d908ecdb2e21d8572e751b8568c04546e678232ecb00",
+          "headSha256": "b46ef5afe23b03929a9b7a8f8e4c980c0a7c3675677ee47dd1ee733649a64e66",
+          "prefixSha256": "9f3e2ade685fce9214a136be2f4b45b984c61b41aa9a50c7bc079b63a50c4dae"
+        }
+      ]
+    },
+    {
+      "id": "my-first-book-of-english-2-dawniej-my-first-book-of-opposites",
+      "title": "My First Book of English 2 (dawniej: My First Book of Opposites)",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/my-first-book-of-english-2-dawniej-my-first-book-of-opposites",
+      "pageLastmod": "2026-09-02T07:42:21+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1788268578409/file/edee/2026/09/47434.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1788268614347/file/edee/2026/09/47434_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1788268617355/file/edee/2026/09/47434_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1731057126399/file/edee/2024/11/57269_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1731057127396/file/edee/2024/11/57269_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1733910988-3849_my-first-book-of-english-2.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/09/1733910988-3849_my-first-book-of-english-2.bnl",
+          "altUrls": [],
+          "size": 20150272,
+          "sha256": "959abba5b08935661df869989dcc3960a7b1ac0cd26db43de5f0e3ddd0808a56",
+          "headSha256": "d3d5bae8a4ef40f7210994035864589c21bf93e8497cd3763a45f24bbf86b7fd",
+          "prefixSha256": "128bcd684e1129beb485c9016bea436b9b2f062f742fe3c721ecaf8817627943"
+        }
+      ]
+    },
+    {
+      "id": "my-first-book-of-english-3",
+      "title": "My First Book of English 3",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/my-first-book-of-english-3",
+      "pageLastmod": "2026-09-02T07:43:00+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785844203992/file/edee/2026/08/68171.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1785844280058/file/edee/2026/08/68171_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785844285352/file/edee/2026/08/68171_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785844290714/file/edee/2026/08/68171_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785844275140/file/edee/2026/08/68171_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1784545739-4101_pl_english_actions.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/08/1784545739-4101_pl_english_actions.bnl",
+          "altUrls": [],
+          "size": 27921408,
+          "sha256": "50d618cd9953be5e44d2f4fa5ba5104fceda660b2f0c4882589b90b916964f95",
+          "headSha256": "a83477dba1cd7e82171703f952df84e752f1bf990b9a58336008c166d35e7092",
+          "prefixSha256": "ba9024caf6cf38e907f60f514edd6677099f1cf319348a0375036ffb57772685"
+        }
+      ]
+    },
+    {
+      "id": "my-first-english",
+      "title": "My first English",
+      "number": "3042",
+      "pageUrl": "https://www.czytajzalbikiem.pl/my-first-english",
+      "pageLastmod": "2025-10-31T13:54:41+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330132767/file/edee/edeeshop/albi-pl/product/hlavni-motiv/18389/18389.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330017857/file/edee/edeeshop/albi-pl/product/galerie/18389/18389_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330018458/file/edee/edeeshop/albi-pl/product/galerie/18389/18389_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330018249/file/edee/edeeshop/albi-pl/product/galerie/18389/18389_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330018041/file/edee/edeeshop/albi-pl/product/galerie/18389/18389_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "pl-my_first_english_3042.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/18389/pl-my_first_english_3042.bnl",
+          "altUrls": [],
+          "size": 34244096,
+          "sha256": "ca2f91bfa6d19052c6fae7150c2f84fcd5ab15a30eb0ea156932156e9daecaf1",
+          "headSha256": "a8ac759dfa8f757a6972cfe9e42ede9c8c6656269d68bc37a15e95714bffa0e7",
+          "prefixSha256": "1a29c3e509b04d509564850192594e723bb7fc167f8a02d1beea2f76c3c2e5d2"
+        }
+      ]
+    },
+    {
+      "id": "nasza-przyroda",
+      "title": "Nasza przyroda",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/nasza-przyroda",
+      "pageLastmod": "2025-10-31T14:21:40+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330170729/file/edee/edeeshop/albi-pl/product/hlavni-motiv/94289/94289.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330114236/file/edee/edeeshop/albi-pl/product/galerie/94289/94289_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330114461/file/edee/edeeshop/albi-pl/product/galerie/94289/94289_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330114680/file/edee/edeeshop/albi-pl/product/galerie/94289/94289_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "3578-nasza-przyroda.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/94289/3578-nasza-przyroda.bnl",
+          "altUrls": [],
+          "size": 259572224,
+          "sha256": "377c9bb6a730fe74e1353f4c34870cdd11c0fecff69ed50b5ef8169aec39c1bb",
+          "headSha256": "4baa7fe66e481dcf7eb05f9f67874b24e9aff319d459e59711b6ff0e489c3e43",
+          "prefixSha256": "8d4f31606abe875298a76ac0d2b31c92f8f1a13b7a48320dc9e6d6f31626eb20"
+        }
+      ]
+    },
+    {
+      "id": "piosenki-dla-dzieci",
+      "title": "Piosenki dla dzieci",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/piosenki-dla-dzieci",
+      "pageLastmod": "2026-04-15T11:00:12+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330135463/file/edee/edeeshop/albi-pl/product/hlavni-motiv/26910/26910-20220913-134145.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330024940/file/edee/edeeshop/albi-pl/product/galerie/26910/26910_1-20220913-134156.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330025369/file/edee/edeeshop/albi-pl/product/galerie/26910/26910_2-20220913-134202.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330025778/file/edee/edeeshop/albi-pl/product/galerie/26910/26910_3-20220913-134208.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330026434/file/edee/edeeshop/albi-pl/product/galerie/26910/26910_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330026225/file/edee/edeeshop/albi-pl/product/galerie/26910/26910_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "piosenki-dla-dzieci_3038-20231017-113949.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/26910/piosenki-dla-dzieci_3038-20231017-113949.bnl",
+          "altUrls": [],
+          "size": 55450112,
+          "sha256": "b849b0957e2667b2faaf5edc8bad586757ba38610bf01c6cb3514ecd069beed4",
+          "headSha256": "b4a183515d3723792725432bc823aabb431ccd6f92acc84e50802037bafcdb1c",
+          "prefixSha256": "5e26d5269bef9a923a1018ea5ad35a27ea1913550efb22684476a8880922002a"
+        }
+      ]
+    },
+    {
+      "id": "piosenki-dla-dzieci-2",
+      "title": "Piosenki dla dzieci 2",
+      "number": "3762",
+      "pageUrl": "https://www.czytajzalbikiem.pl/piosenki-dla-dzieci-2",
+      "pageLastmod": "2026-04-15T11:01:16+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330167249/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92254/92254.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330105385/file/edee/edeeshop/albi-pl/product/galerie/92254/92254_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330105588/file/edee/edeeshop/albi-pl/product/galerie/92254/92254_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330105805/file/edee/edeeshop/albi-pl/product/galerie/92254/92254_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330106172/file/edee/edeeshop/albi-pl/product/galerie/92254/92254_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330105991/file/edee/edeeshop/albi-pl/product/galerie/92254/92254_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "piosenki-dla-dzieci-2_3762.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/92254/piosenki-dla-dzieci-2_3762.bnl",
+          "altUrls": [],
+          "size": 47673856,
+          "sha256": "51ddf2c0257111754f09d0a1d1fa7bd4a4d138dd762a6ad54e4e6f32560fc03d",
+          "headSha256": "1ce44b43dcb14d48ba99a08c52099204912bd21673cbd292180ae54453294870",
+          "prefixSha256": "cad6552badda9aa7bd27729c3ee401a7dc9db80590e69922d46c2aa9b8f93cc2"
+        }
+      ]
+    },
+    {
+      "id": "pociagiem-przez-caly-rok",
+      "title": "Pociągiem przez cały rok",
+      "number": "3798",
+      "pageUrl": "https://www.czytajzalbikiem.pl/pociagiem-przez-caly-rok",
+      "pageLastmod": "2025-10-31T14:19:37+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1725614953392/file/edee/2024/09/85535.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1725614966001/file/edee/2024/09/85535_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1725614967023/file/edee/2024/09/85535_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1725614966404/file/edee/2024/09/85535_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1708434378-pociagiem-przez-caly-rok_3798.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/85535/1708434378-pociagiem-przez-caly-rok_3798.bnl",
+          "altUrls": [],
+          "size": 24256512,
+          "sha256": "858932409039fd0c1c5150ee22b3070cdb797ca96d074748663a936a3b3b5914",
+          "headSha256": "846949d5c899cb87dc9d7f2733c5798dae58d82d8bc5d4b66d4354b94dd3da0f",
+          "prefixSha256": "f56b949883d20357356126234febafbe30cf6bef8183433b9ee96107741d2c5b"
+        }
+      ]
+    },
+    {
+      "id": "policjanci",
+      "title": "Policjanci",
+      "number": "3389",
+      "pageUrl": "https://www.czytajzalbikiem.pl/policjanci",
+      "pageLastmod": "2025-10-31T14:22:20+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330171490/file/edee/edeeshop/albi-pl/product/hlavni-motiv/97415/97415.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330116473/file/edee/edeeshop/albi-pl/product/galerie/97415/97415_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330116694/file/edee/edeeshop/albi-pl/product/galerie/97415/97415_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330117218/file/edee/edeeshop/albi-pl/product/galerie/97415/97415_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330116977/file/edee/edeeshop/albi-pl/product/galerie/97415/97415_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "policjanci_3389.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/97415/policjanci_3389.bnl",
+          "altUrls": [],
+          "size": 47618560,
+          "sha256": "bf627d8213cc4656d06a4d2cd0c150d9ee43c1688d3f38d5e986cb0cdff31a28",
+          "headSha256": "960582c930489358160054a16f9c6d43c98e29f11ed663886b6c346e0d9d4a81",
+          "prefixSha256": "675db5ce0e41511ae88d892813206edbbc5f9c5215d1e9f0a8c9b34963c7cf1a"
+        }
+      ]
+    },
+    {
+      "id": "poznaje-emocje",
+      "title": "Poznaję emocje",
+      "number": "3818",
+      "pageUrl": "https://www.czytajzalbikiem.pl/poznaje-emocje",
+      "pageLastmod": "2025-10-31T14:49:14+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1726642568714/file/edee/2024/09/64563.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1726642576644/file/edee/2024/09/64563_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726642576235/file/edee/2024/09/64563_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726642575732/file/edee/2024/09/64563_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726642575293/file/edee/2024/09/64563_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1726642574895/file/edee/2024/09/64563_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "3818_poznaje-emocje.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/09/3818_poznaje-emocje.bnl",
+          "altUrls": [],
+          "size": 147057152,
+          "sha256": "5c6b3f29ff52a9b1ebb5c8f9bc378c564580ec604c4d7e8d5680e5bd59e5f907",
+          "headSha256": "e06fa39e6a38ccf91db55019b98613f30da4fc1d117ada5ba51d45da4210b18a",
+          "prefixSha256": "f9f9607b619d3130de25b62cb2024a2071d0a35d6723de9e58279638d840ac42"
+        }
+      ]
+    },
+    {
+      "id": "przykladowe-strony-dzwiekowe-w-przewodniku-do-piora-albik",
+      "title": "Przykładowe strony dźwiękowe w przewodniku do pióra Albik 1.0 i 2.0",
+      "number": "3787",
+      "pageUrl": "https://www.czytajzalbikiem.pl/przykladowe-strony-dzwiekowe-w-przewodniku-do-piora-albik",
+      "pageLastmod": "2025-10-31T14:57:26+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1746610762852/file/edee/2025/05/przewodniki.png",
+      "imageUrls": [],
+      "files": [
+        {
+          "fileName": "przewodnik-do-piora_3787.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/05/przewodnik-do-piora_3787.bnl",
+          "altUrls": [],
+          "size": 53756416,
+          "sha256": "9a893cad20bb9b031408c05a786ce8fe354cc3b619cb905c48ca691727a6d888",
+          "headSha256": "5669a3d74bcb9624d5bd5c8e90543967751d433d6a58b7227286ee20a595d1b7",
+          "prefixSha256": "f353ecc22d46e8f557d56b1cd49c7f476040c4fe9d3607fe8d33ade709071f0f"
+        }
+      ]
+    },
+    {
+      "id": "psy-koty-i-inne-istoty",
+      "title": "Psy, koty i inne istoty",
+      "number": "4084",
+      "pageUrl": "https://www.czytajzalbikiem.pl/psy-koty-i-inne-istoty",
+      "pageLastmod": "2026-09-14T10:09:37+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785843496361/file/edee/2026/08/37042.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1785843563055/file/edee/2026/08/37042_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785843569587/file/edee/2026/08/37042_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785843575652/file/edee/2026/08/37042_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1785843557057/file/edee/2026/08/37042_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4084_psy-koty-i-inne-istoty.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/09/4084_psy-koty-i-inne-istoty.bnl",
+          "altUrls": [],
+          "size": 267746816,
+          "sha256": "8025defdc77a0f931f2e0c5c5ec82c816d556019affe36ad7a03ea02c782b16d",
+          "headSha256": "1ee91ff5fed6ba1d3a7d284d43e5002a538ec5b86384bbb8f7210653589afae8",
+          "prefixSha256": "e9801a9541957e73d2d844da28b31e4e63bfc9e424c7c650b08309750c3ba2e7"
+        }
+      ]
+    },
+    {
+      "id": "puzzle-nasz-las",
+      "title": "Puzzle Nasz las",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/puzzle-nasz-las",
+      "pageLastmod": "2025-10-31T13:58:09+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330140294/file/edee/edeeshop/albi-pl/product/hlavni-motiv/31937/31937-20220913-141234.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330038077/file/edee/edeeshop/albi-pl/product/galerie/31937/31937_1-20220913-141241.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330039191/file/edee/edeeshop/albi-pl/product/galerie/31937/31937_3-20220913-141253.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330038448/file/edee/edeeshop/albi-pl/product/galerie/31937/31937_2-20220913-141247.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "puzzle-nasz-las.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/31937/puzzle-nasz-las.bnl",
+          "altUrls": [],
+          "size": 38548992,
+          "sha256": "7d48c6fdc083aa16feab3d99cb6f3d963b19688bea7b38b0aed1b03e166a9535",
+          "headSha256": "efc8be8c0d28b254007ab801937156500cdffc31aaf5f5ad04e858dd34b21b7f",
+          "prefixSha256": "d3b4e0bb0fb00576cd37ef86ce195086a760272f85e52d65065cd1e617f8212c"
+        }
+      ]
+    },
+    {
+      "id": "puzzle-wszechswiat",
+      "title": "Puzzle Wszechświat",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/puzzle-wszechswiat",
+      "pageLastmod": "2025-10-31T14:12:44+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330153542/file/edee/edeeshop/albi-pl/product/hlavni-motiv/68851/68851-20220913-140350.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330076054/file/edee/edeeshop/albi-pl/product/galerie/68851/68851_1-20220913-140400.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330077490/file/edee/edeeshop/albi-pl/product/galerie/68851/68851_3-20220913-140411.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330076720/file/edee/edeeshop/albi-pl/product/galerie/68851/68851_2-20220913-140406.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wszechswiat.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/68851/wszechswiat.bnl",
+          "altUrls": [],
+          "size": 39880704,
+          "sha256": "9bd9c7419578ba60509bdfe61e5a5ce15a08b964774d67d7735afa928e6cc135",
+          "headSha256": "3130167be8436adce2eac59c7c4406a972c2d6f9dd7bfb766639d9c0006f72b2",
+          "prefixSha256": "5029259c13f34ba89fef55895617860725f5dbae8deb7e58feb4c2f70993aa12"
+        }
+      ]
+    },
+    {
+      "id": "slownik-jezyka-angielskiego",
+      "title": "Słownik języka angielskiego",
+      "number": "2948",
+      "pageUrl": "https://www.czytajzalbikiem.pl/slownik-jezyka-angielskiego",
+      "pageLastmod": "2026-10-30T08:40:45+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330146919/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34762/34762-20220913-134935.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330060209/file/edee/edeeshop/albi-pl/product/galerie/34762/34762_1-20220913-134948.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330061237/file/edee/edeeshop/albi-pl/product/galerie/34762/34762_4-20220913-134958.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330060844/file/edee/edeeshop/albi-pl/product/galerie/34762/34762_3-20220913-134953.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330061628/file/edee/edeeshop/albi-pl/product/galerie/34762/34762_5-20220913-135003.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330062070/file/edee/edeeshop/albi-pl/product/galerie/34762/34762_6-20220913-135008.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "slownik-jezyka-angielskiego_v2_2948.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/10/slownik-jezyka-angielskiego_v2_2948.bnl",
+          "altUrls": [],
+          "size": 131638272,
+          "sha256": "12a8e8a809e5b0e14645792056ef272daf8f67d79b8eacfd8c43b51b5d5f2d5f",
+          "headSha256": "f64d4771950c05fa59d4214f574a93a9d1130f97a8bd68b9a2c1cb0bcf0fdf30",
+          "prefixSha256": "74c89018a6f442314bd298dd5fc59d7b950ede933a2431a68942a17685507344"
+        }
+      ]
+    },
+    {
+      "id": "slownik-jezyka-francuskiego",
+      "title": "Słownik języka francuskiego",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/slownik-jezyka-francuskiego",
+      "pageLastmod": "2025-10-31T14:54:43+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1737980014152/file/edee/2025/01/54821_2.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1737980035932/file/edee/2025/01/54821_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1737980038885/file/edee/2025/01/54821_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1737980041288/file/edee/2025/01/54821_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1737980033089/file/edee/2025/01/54821_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "slownik-jezyka-francuskiego.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/02/slownik-jezyka-francuskiego.bnl",
+          "altUrls": [],
+          "size": 91602432,
+          "sha256": "8e2bd1f993ec85c3b7f144723a4b9fdc294b6895dc6075f25df327f59b81447f",
+          "headSha256": "b327fe5a2364804e71f1c250922b4a92c7789ec5508b32dcb5868c65f559927d",
+          "prefixSha256": "c9c51d3e6f4674c1597e8ea4032b51ff0e2492934e590f822c62e73c90ea5473"
+        }
+      ]
+    },
+    {
+      "id": "slownik-jezyka-hiszpanskiego",
+      "title": "Słownik języka hiszpańskiego",
+      "number": "3585",
+      "pageUrl": "https://www.czytajzalbikiem.pl/slownik-jezyka-hiszpanskiego",
+      "pageLastmod": "2025-10-31T14:21:22+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330170344/file/edee/edeeshop/albi-pl/product/hlavni-motiv/93721/93721.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330113288/file/edee/edeeshop/albi-pl/product/galerie/93721/93721_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330113479/file/edee/edeeshop/albi-pl/product/galerie/93721/93721_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330113665/file/edee/edeeshop/albi-pl/product/galerie/93721/93721_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330113850/file/edee/edeeshop/albi-pl/product/galerie/93721/93721_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "slownik-jezyka-hiszpanskiego_3585.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/93721/slownik-jezyka-hiszpanskiego_3585.bnl",
+          "altUrls": [],
+          "size": 91806208,
+          "sha256": "939d418d084eb1a528f839f42b1bb57bc1496fbdd349e1997618e7d090f243e8",
+          "headSha256": "8cf5ac98ae523044f27158682ab770f108017150ccfb50553182bc7e38fd8d26",
+          "prefixSha256": "55360f34f03e31298dec031d47d51db9354d14e74d4c3961da75acbe8091e037"
+        }
+      ]
+    },
+    {
+      "id": "slownik-jezyka-niemieckiego",
+      "title": "Słownik języka niemieckiego",
+      "number": "3272",
+      "pageUrl": "https://www.czytajzalbikiem.pl/slownik-jezyka-niemieckiego",
+      "pageLastmod": "2025-10-31T13:53:18+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330125280/file/edee/edeeshop/albi-pl/product/hlavni-motiv/14952/14952-20220913-134338.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330004550/file/edee/edeeshop/albi-pl/product/galerie/14952/14952_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330003411/file/edee/edeeshop/albi-pl/product/galerie/14952/14952_1-20220913-134357.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "lownik_jezyka_niemieckiego_3272.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/14952/lownik_jezyka_niemieckiego_3272.bnl",
+          "altUrls": [],
+          "size": 113758208,
+          "sha256": "1d75ee48d34c5701bb6d9f02e43437120137c327f5d2e96d91d744915380fac5",
+          "headSha256": "f0748d8d50d77b4b8e213099913b62a972a98126752a3b9889d3614b6a39ab09",
+          "prefixSha256": "b401b553f660941b9f410558c14aa6bc86e16b90d10f40333b47d3e6e8d127c5"
+        }
+      ]
+    },
+    {
+      "id": "smieciarze",
+      "title": "Śmieciarze",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/smieciarze",
+      "pageLastmod": "2025-10-31T14:02:15+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330144139/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34548/34548-20220913-140902.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330050792/file/edee/edeeshop/albi-pl/product/galerie/34548/34548_1-20220913-140915.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330051313/file/edee/edeeshop/albi-pl/product/galerie/34548/34548_2-20220913-140921.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330052347/file/edee/edeeshop/albi-pl/product/galerie/34548/34548_4-20220913-140934.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330051866/file/edee/edeeshop/albi-pl/product/galerie/34548/34548_3-20220913-140927.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "smieciarze.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34548/smieciarze.bnl",
+          "altUrls": [],
+          "size": 76363776,
+          "sha256": "7afe68b3c5d9c2c5fa7d32e6e0004ebf5b93729556a50d9c7e647409e9a23c0b",
+          "headSha256": "9e887d114e848b876a8b765c2e8b5be7d8d24f0c4e2412560f8895323d5e289e",
+          "prefixSha256": "ffc86c1ec66bd0b549e39980a16bf166bc1c68ef91c3c7cb5a1f92e22edc757f"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "number": "3801",
+      "pageUrl": "https://www.czytajzalbikiem.pl/sport",
+      "pageLastmod": "2025-10-31T14:12:14+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330151490/file/edee/edeeshop/albi-pl/product/hlavni-motiv/64588/kc_hravy_sport_3d_zavrena_pl_rgb.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330072936/file/edee/edeeshop/albi-pl/product/galerie/64588/kc_hravy_sport_3d_otevrena_pl_rgb.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330073138/file/edee/edeeshop/albi-pl/product/galerie/64588/kc_hravy_sport_3d_zavrena_pl_rgb.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330073359/file/edee/edeeshop/albi-pl/product/galerie/64588/kc_hravy_sport_rozehrane_pl_rgb.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "3801_sport.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/64588/3801_sport.bnl",
+          "altUrls": [],
+          "size": 160487936,
+          "sha256": "deb798aeaa124d84afc5b34139e6108152d5f512c602b6b6ca8fb620a8afd9b2",
+          "headSha256": "7fe3b6c0f0efe5d423c04cbf974fcaef7a593d401f3c1ff5e42c822736a485e0",
+          "prefixSha256": "05061858626acab11446342af36c57f8cbfd8e6e291300f3c339711bbb4c0db1"
+        }
+      ]
+    },
+    {
+      "id": "srodki-transportu",
+      "title": "Środki transportu",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/srodki-transportu",
+      "pageLastmod": "2025-10-31T13:59:01+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330142891/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34546/34546-20220913-141339.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330046280/file/edee/edeeshop/albi-pl/product/galerie/34546/34546_1-20220913-141348.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330046684/file/edee/edeeshop/albi-pl/product/galerie/34546/34546_2-20220913-141354.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330047979/file/edee/edeeshop/albi-pl/product/galerie/34546/34546_4-20220913-141406.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330047346/file/edee/edeeshop/albi-pl/product/galerie/34546/34546_3-20220913-141400.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "srodki-transportu.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34546/srodki-transportu.bnl",
+          "altUrls": [],
+          "size": 27360256,
+          "sha256": "f90af03301d0a6c8f276ba99229e38dff91a26b4393f44a643a23d853050302b",
+          "headSha256": "08836a37947d471fca3adba91443960ad048565705666710f27fa83dbf91ecd8",
+          "prefixSha256": "7ca606b7ebadd94aebfef65e987814d0e8b50f4bab27bf0dc163b8921d1b89f2"
+        }
+      ]
+    },
+    {
+      "id": "strazacy",
+      "title": "Strażacy",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/strazacy",
+      "pageLastmod": "2025-10-31T14:01:49+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330143525/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34547/34547-20220913-140731.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330048730/file/edee/edeeshop/albi-pl/product/galerie/34547/34547_1-20220913-140740.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330049141/file/edee/edeeshop/albi-pl/product/galerie/34547/34547_2-20220913-140745.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330050152/file/edee/edeeshop/albi-pl/product/galerie/34547/34547_4-20220913-140757.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330049634/file/edee/edeeshop/albi-pl/product/galerie/34547/34547_3-20220913-140751.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "strazacy.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34547/strazacy.bnl",
+          "altUrls": [],
+          "size": 78504960,
+          "sha256": "335ffe23e082435679b76b7888a10a3329c1cd7561b06852b1ba399e0aaa987e",
+          "headSha256": "451f08e11291bf07a88f37859a0910911e875b0db9718b74a965c06026560103",
+          "prefixSha256": "067bac44df71dba510dc29e6722d8fc312239dedc0a6936a2639255d8228705c"
+        }
+      ]
+    },
+    {
+      "id": "swiat-zwierzat",
+      "title": "Świat zwierząt",
+      "number": "1976",
+      "pageUrl": "https://www.czytajzalbikiem.pl/swiat-zwierzat",
+      "pageLastmod": "2025-10-31T14:34:28+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330159474/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72305/72305-20220920-150428.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330087765/file/edee/edeeshop/albi-pl/product/galerie/72305/72305_1-20220920-150434.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330088331/file/edee/edeeshop/albi-pl/product/galerie/72305/72305_2-20220920-150440.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330089564/file/edee/edeeshop/albi-pl/product/galerie/72305/72305_4-20220920-150452.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330089001/file/edee/edeeshop/albi-pl/product/galerie/72305/72305_3-20220920-150446.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "swiat-zwierzat_1976.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/72305/swiat-zwierzat_1976.bnl",
+          "altUrls": [],
+          "size": 57490944,
+          "sha256": "60d01ca5cfafec8b425a38e37b190840ce53c009f25d2dc4cec19ca3caf4e023",
+          "headSha256": "e86a3fbf6a99a44afe532b667cfa82d6182aad06f520b4885742b4254a26b4b4",
+          "prefixSha256": "e4b85646fb11bdf3619b68560fed9153e1f2670b7b477abc82715d07109b0b60"
+        }
+      ]
+    },
+    {
+      "id": "sztuka",
+      "title": "Sztuka",
+      "number": "4003",
+      "pageUrl": "https://www.czytajzalbikiem.pl/sztuka",
+      "pageLastmod": "2025-10-31T14:55:04+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1738583396947/file/edee/2025/02/88981.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1738583484343/file/edee/2025/02/88981_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1738583489713/file/edee/2025/02/88981_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1738583480207/file/edee/2025/02/88981_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1738583477097/file/edee/2025/02/88981_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "4003_sztuka.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/03/4003_sztuka.bnl",
+          "altUrls": [],
+          "size": 165036544,
+          "sha256": "6cb0ef679dc6f9807058f99c96c2b31db45537942d86ad68acb11031db01bef3",
+          "headSha256": "15c281dfb120b05f7e0fc53031a2ff371e8a3291b22998e5805bd843baab3335",
+          "prefixSha256": "6aeaf4666e3eaabd979240aa6ca3e0351b6e1ed6bf209decaf6757e8df926500"
+        }
+      ]
+    },
+    {
+      "id": "szumia-liscie",
+      "title": "Szumią liście",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/szumia-liscie",
+      "pageLastmod": "2025-10-31T14:19:55+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330166088/file/edee/edeeshop/albi-pl/product/hlavni-motiv/88753/88753.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330102475/file/edee/edeeshop/albi-pl/product/galerie/88753/88753_1-20240307-094815.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330102893/file/edee/edeeshop/albi-pl/product/galerie/88753/88753_2-20240307-094821.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330103257/file/edee/edeeshop/albi-pl/product/galerie/88753/88753_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "szumia-liscie_3785-20240320-082047.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/88753/szumia-liscie_3785-20240320-082047.bnl",
+          "altUrls": [],
+          "size": 148244480,
+          "sha256": "56ed775316615618c58454e4769b71e1857aa60b2d60579708643c481ef038d7",
+          "headSha256": "ee5fcb6d5413a1803bcfc4fe35da50ebfdbd903ab8f27300bec2ee56de86e9ce",
+          "prefixSha256": "a43d25e591bb643474e2892206b1557f77e5a52adeda936fb9297411aa641316"
+        }
+      ]
+    },
+    {
+      "id": "tolki-animal-kingdoms-wersja-angielska",
+      "title": "Tolki - Animal Kingdoms - Wersja angielska",
+      "number": "3230",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-animal-kingdoms-wersja-angielska",
+      "pageLastmod": "2025-10-31T13:54:13+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734529229397/file/edee/2024/12/17309.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330012061/file/edee/edeeshop/albi-pl/product/galerie/17309/17309_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330012272/file/edee/edeeshop/albi-pl/product/galerie/17309/17309_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330012484/file/edee/edeeshop/albi-pl/product/galerie/17309/17309_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "animal-kingdoms_3230.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17309/animal-kingdoms_3230.bnl",
+          "altUrls": [],
+          "size": 131918848,
+          "sha256": "19f7b10c3ff2c4d2d87d1098350f57fc64d79c2b1aed66a9f5228eeae08f2f87",
+          "headSha256": "dc5e1bc1e69bb089869c5758b1b36e161a1e948a37c309a9e58c755e1acc3cbe",
+          "prefixSha256": "a9d135f334df85ef55a1fb2d4015b417ae4ec25ae184a77a387ca166f54dc26b"
+        }
+      ]
+    },
+    {
+      "id": "tolki-learning-with-fairytales-wersja-angielska",
+      "title": "Tolki - Learning with Fairytales - Wersja Angielska",
+      "number": "3338",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-learning-with-fairytales-wersja-angielska",
+      "pageLastmod": "2025-10-31T14:24:14+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330127604/file/edee/edeeshop/albi-pl/product/hlavni-motiv/16578/16578.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330008249/file/edee/edeeshop/albi-pl/product/galerie/16578/16578_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330008636/file/edee/edeeshop/albi-pl/product/galerie/16578/16578_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330009193/file/edee/edeeshop/albi-pl/product/galerie/16578/16578_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330008924/file/edee/edeeshop/albi-pl/product/galerie/16578/16578_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1664971006-learning-with-fairytales_3338.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/16578/1664971006-learning-with-fairytales_3338.bnl",
+          "altUrls": [],
+          "size": 85812224,
+          "sha256": "8b98d879ff96844aee3c0b82878a7b5076191f5623047304ab5cc891c9a6e78d",
+          "headSha256": "dc94e2496a73f9ae7fb781ec2b12bfccf802eb2579728799117491e753025ba3",
+          "prefixSha256": "5c801c28b8ed716b3650ea0c33cb2fafe521feeff9c266c5f740167f59f0e383"
+        }
+      ]
+    },
+    {
+      "id": "tolki-my-first-colours-and-shapes-wersja-angielska",
+      "title": "Tolki - My First Colours and Shapes - Wersja Angielska",
+      "number": "3276",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-my-first-colours-and-shapes-wersja-angielska",
+      "pageLastmod": "2025-10-31T13:53:47+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734528674122/file/edee/2024/12/17308.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330011119/file/edee/edeeshop/albi-pl/product/galerie/17308/17308_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330011399/file/edee/edeeshop/albi-pl/product/galerie/17308/17308_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330011638/file/edee/edeeshop/albi-pl/product/galerie/17308/17308_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "my-first-colours-and-shapes_3276.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17308/my-first-colours-and-shapes_3276.bnl",
+          "altUrls": [],
+          "size": 113656320,
+          "sha256": "0d33543838d64e6cc82d8790623fcf6aab0de7b1a1394cfb59e10fafabc60ec9",
+          "headSha256": "b5d4dac400bc15f1ba3277b9f6776ff83d7f0ec01c949c519e4f37332ec6ca79",
+          "prefixSha256": "b4e016cd71ca86c555b7ed38a8876ea1fd7cb76435551e318ac72b6759c1d4ba"
+        }
+      ]
+    },
+    {
+      "id": "tolki-world-atlas-wersja-angielska",
+      "title": "Tolki - World Atlas - Wersja Angielska",
+      "number": "3559",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-world-atlas-wersja-angielska",
+      "pageLastmod": "2025-10-31T14:24:33+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330128160/file/edee/edeeshop/albi-pl/product/hlavni-motiv/17307/17307.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330009680/file/edee/edeeshop/albi-pl/product/galerie/17307/17307_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330009941/file/edee/edeeshop/albi-pl/product/galerie/17307/17307_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330010589/file/edee/edeeshop/albi-pl/product/galerie/17307/17307_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330010300/file/edee/edeeshop/albi-pl/product/galerie/17307/17307_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1665386481-world-atlas_3559.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/17307/1665386481-world-atlas_3559.bnl",
+          "altUrls": [],
+          "size": 85375488,
+          "sha256": "ac9984342571fab945b5f5e316b028d18d3b5c1c5eacdd57731910846ae0cc40",
+          "headSha256": "e7da7f1eb88c4cf4044af0947d5e4558f9c4d4c4f8dd7e8d18190ebe251b62a6",
+          "prefixSha256": "c1d0efdf651ad79ce3aabe160d35fe30a9e14976b92d85282f1363e2f2275522"
+        }
+      ]
+    },
+    {
+      "id": "tolki-zestaw-animal-kingdoms-en",
+      "title": "Tolki Zestaw Animal Kingdoms EN",
+      "number": "3230",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-zestaw-animal-kingdoms-en",
+      "pageLastmod": "2025-10-31T14:53:05+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734530298526/file/edee/2024/12/61537.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1734530303345/file/edee/2024/12/61537_2-20241218-145823.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734530287519/file/edee/2024/12/61537_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734530290756/file/edee/2024/12/61537_8.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734530289967/file/edee/2024/12/61537_6.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734530286542/file/edee/2024/12/61537_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1730808703-animal-kingdoms_3230.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/1730808703-animal-kingdoms_3230.bnl",
+          "altUrls": [],
+          "size": 131918848,
+          "sha256": "19f7b10c3ff2c4d2d87d1098350f57fc64d79c2b1aed66a9f5228eeae08f2f87",
+          "headSha256": "dc5e1bc1e69bb089869c5758b1b36e161a1e948a37c309a9e58c755e1acc3cbe",
+          "prefixSha256": "a9d135f334df85ef55a1fb2d4015b417ae4ec25ae184a77a387ca166f54dc26b"
+        }
+      ]
+    },
+    {
+      "id": "tolki-zestaw-z-piorem-learning-with-fairytales-en",
+      "title": "Tolki Zestaw z piórem Learning with Fairytales EN",
+      "number": "3338",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-zestaw-z-piorem-learning-with-fairytales-en",
+      "pageLastmod": "2025-10-31T14:54:18+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734604999319/file/edee/2024/12/61538.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1734605050945/file/edee/2024/12/61538_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734605058217/file/edee/2024/12/61538_9.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734605052226/file/edee/2024/12/61538_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734605054132/file/edee/2024/12/61538_7.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734605055841/file/edee/2024/12/61538_8.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1730809210-1664971006-learning-with-fairytales_3338.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/1730809210-1664971006-learning-with-fairytales_3338.bnl",
+          "altUrls": [],
+          "size": 85812224,
+          "sha256": "8b98d879ff96844aee3c0b82878a7b5076191f5623047304ab5cc891c9a6e78d",
+          "headSha256": "dc94e2496a73f9ae7fb781ec2b12bfccf802eb2579728799117491e753025ba3",
+          "prefixSha256": "5c801c28b8ed716b3650ea0c33cb2fafe521feeff9c266c5f740167f59f0e383"
+        }
+      ]
+    },
+    {
+      "id": "tolki-zestaw-z-piorem-my-first-colours-and-shapes-en",
+      "title": "Tolki Zestaw z piórem My first colours and shapes EN",
+      "number": "3276",
+      "pageUrl": "https://www.czytajzalbikiem.pl/tolki-zestaw-z-piorem-my-first-colours-and-shapes-en",
+      "pageLastmod": "2025-10-31T14:53:46+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1734603943248/file/edee/2024/12/61536.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1734604034637/file/edee/2024/12/61536_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734604037269/file/edee/2024/12/61536_8.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734604036812/file/edee/2024/12/61536_7.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1734604035901/file/edee/2024/12/61536_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "1730808338-my-first-colours-and-shapes_3276.bnl",
+          "url": "https://albidownload.eu/file/edee/2024/12/1730808338-my-first-colours-and-shapes_3276.bnl",
+          "altUrls": [],
+          "size": 113656320,
+          "sha256": "0d33543838d64e6cc82d8790623fcf6aab0de7b1a1394cfb59e10fafabc60ec9",
+          "headSha256": "b5d4dac400bc15f1ba3277b9f6776ff83d7f0ec01c949c519e4f37332ec6ca79",
+          "prefixSha256": "b4e016cd71ca86c555b7ed38a8876ea1fd7cb76435551e318ac72b6759c1d4ba"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "number": "2416",
+      "pageUrl": "https://www.czytajzalbikiem.pl/transport",
+      "pageLastmod": "2026-11-18T08:06:45+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330149200/file/edee/edeeshop/albi-pl/product/hlavni-motiv/49612/49612-20220920-150749.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330066752/file/edee/edeeshop/albi-pl/product/galerie/49612/49612_1-20220920-150757.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330067381/file/edee/edeeshop/albi-pl/product/galerie/49612/49612_2-20220920-150803.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330068538/file/edee/edeeshop/albi-pl/product/galerie/49612/49612_4-20220920-150814.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330067977/file/edee/edeeshop/albi-pl/product/galerie/49612/49612_3-20220920-150808.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "transport_2416.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/11/transport_2416.bnl",
+          "altUrls": [],
+          "size": 170851840,
+          "sha256": "023266909ca4883d66118da22f8412060f816213663b740755d3366e8dffac4f",
+          "headSha256": "cd5247131f52a87faf9a5e75cd5dadff11d1ae5ec2e5585df4d9010d93906fa7",
+          "prefixSha256": "5e4402c1a3150b3815672e2468192c6acdd0f40a4a4223aaa4781dca46fe707a"
+        }
+      ]
+    },
+    {
+      "id": "umiem-mnozyc",
+      "title": "Umiem mnożyć",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/umiem-mnozyc",
+      "pageLastmod": "2025-10-31T14:20:11+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330166855/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92225/92225.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330104845/file/edee/edeeshop/albi-pl/product/galerie/92225/92225_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330105025/file/edee/edeeshop/albi-pl/product/galerie/92225/92225_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "tabliczka_mnozenia_3650-20230906-120736.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/92225/tabliczka_mnozenia_3650-20230906-120736.bnl",
+          "altUrls": [],
+          "size": 14261760,
+          "sha256": "3ab3c2573a8c776b1ce13739b8d72a7bd0a1c70cde97a90695132124b111cbfc",
+          "headSha256": "207e02cca6a45577b5c771eb93adda7c41c3df8eea733e08dcea06f71a21a0af",
+          "prefixSha256": "88915030580a69a47ca75152789b58927e3c3a20e87ad860e1f47c1c49b7364c"
+        }
+      ]
+    },
+    {
+      "id": "wesola-nauka",
+      "title": "Wesoła nauka",
+      "number": "3231",
+      "pageUrl": "https://www.czytajzalbikiem.pl/wesola-nauka",
+      "pageLastmod": "2026-09-22T10:38:52+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330126521/file/edee/edeeshop/albi-pl/product/hlavni-motiv/16151/16151-20220913-131330.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330005602/file/edee/edeeshop/albi-pl/product/galerie/16151/16151_1-20220913-131345.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330006053/file/edee/edeeshop/albi-pl/product/galerie/16151/16151_2-20220913-131350.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330006506/file/edee/edeeshop/albi-pl/product/galerie/16151/16151_3-20220913-131355.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330006890/file/edee/edeeshop/albi-pl/product/galerie/16151/16151_4-20220913-131400.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wesola-nauka_3231.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/09/wesola-nauka_3231.bnl",
+          "altUrls": [],
+          "size": 134675456,
+          "sha256": "a2661636bd05e852cc5fd649b8e2e24a077bb390a9da5d29234eaf2feb47a8da",
+          "headSha256": "89efbdd6fc509f0489cc7606aac96749aa1c3b4c73c2934c0e83e7181a08c9c1",
+          "prefixSha256": "8e5c25830dd4732590cceeac3d000e91799f9314e37a236cf53e1ccbe793933a"
+        }
+      ]
+    },
+    {
+      "id": "wesole-liczby",
+      "title": "Wesołe liczby",
+      "number": "3663",
+      "pageUrl": "https://www.czytajzalbikiem.pl/wesole-liczby",
+      "pageLastmod": "2025-10-31T14:20:46+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330167622/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92255/92255.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330106572/file/edee/edeeshop/albi-pl/product/galerie/92255/92255_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330106829/file/edee/edeeshop/albi-pl/product/galerie/92255/92255_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330107297/file/edee/edeeshop/albi-pl/product/galerie/92255/92255_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330107046/file/edee/edeeshop/albi-pl/product/galerie/92255/92255_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wesole-liczby_3663.bnl",
+          "url": "https://albidownload.eu/file/edee/2025/04/wesole-liczby_3663.bnl",
+          "altUrls": [],
+          "size": 79819264,
+          "sha256": "16d85ef2c19ea011bd7e204dd228d57a3b4b58c105956ee6d9361c5ec84f5b47",
+          "headSha256": "7a863daa42f95de94b2dab62461e3bad9fefbd23bbc4f383a07a67e3db08702e",
+          "prefixSha256": "285e6adaa923905e3a565fcef748e35fffaa4ad3d06c96b254d92ef956462664"
+        }
+      ]
+    },
+    {
+      "id": "weterynarze",
+      "title": "Weterynarze",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/weterynarze",
+      "pageLastmod": "2025-10-31T14:29:56+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330142201/file/edee/edeeshop/albi-pl/product/hlavni-motiv/34545/34545-20220913-141013.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330044223/file/edee/edeeshop/albi-pl/product/galerie/34545/34545_1-20220913-141023.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330044595/file/edee/edeeshop/albi-pl/product/galerie/34545/34545_2-20220913-141029.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330045676/file/edee/edeeshop/albi-pl/product/galerie/34545/34545_4-20220913-141043.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330045080/file/edee/edeeshop/albi-pl/product/galerie/34545/34545_3-20220913-141036.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "weterynarze.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/34545/weterynarze.bnl",
+          "altUrls": [],
+          "size": 68297728,
+          "sha256": "c6914b9ed0bccf3c200019cc59b83f50053e13f03ff1973e18473374513caecd",
+          "headSha256": "4415e601546b24499955d6fe49dacca7c1ededc4d0a39901ff68a12123c11028",
+          "prefixSha256": "d7d0460ec6b6b76cef46c11a15295a96da6a71a13f2c64a9f13e0355bc2248e6"
+        }
+      ]
+    },
+    {
+      "id": "wiosna",
+      "title": "Wiosna",
+      "number": "3387",
+      "pageUrl": "https://www.czytajzalbikiem.pl/wiosna",
+      "pageLastmod": "2025-10-31T14:44:29+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330173631/file/edee/edeeshop/albi-pl/product/hlavni-motiv/99361/99361.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330122900/file/edee/edeeshop/albi-pl/product/galerie/99361/99361_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330123125/file/edee/edeeshop/albi-pl/product/galerie/99361/99361_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330123636/file/edee/edeeshop/albi-pl/product/galerie/99361/99361_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330123398/file/edee/edeeshop/albi-pl/product/galerie/99361/99361_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wiosna_3387.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/99361/wiosna_3387.bnl",
+          "altUrls": [],
+          "size": 33414144,
+          "sha256": "5d930d6ceb14500b503a6ee51bf2d2ba9ca395355f3222fb884ddc2e9fb05d4c",
+          "headSha256": "5e098973ef61425f253e8d7232a2521325cf1819e8e32d77d501c86e156cfde8",
+          "prefixSha256": "29c79514314596d71b19ad86861fd6cbac9db0616c9f4d813b992c4897a355c0"
+        }
+      ]
+    },
+    {
+      "id": "wrozka-i-ksiezniczka",
+      "title": "Wróżka i księżniczka",
+      "number": "3793",
+      "pageUrl": "https://www.czytajzalbikiem.pl/wrozka-i-ksiezniczka",
+      "pageLastmod": "2025-10-31T14:19:18+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330165125/file/edee/edeeshop/albi-pl/product/hlavni-motiv/84008/kc_vila_a_princezna_3d_zavrena_pl_rgb-20240402-091535.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330100435/file/edee/edeeshop/albi-pl/product/galerie/84008/kc_vila-a-princezna_3d_otevrena_pl_rgb-20240402-091119.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330100874/file/edee/edeeshop/albi-pl/product/galerie/84008/kc_vila-a-princezna_rozehrane_pl_rgb-20240402-091141.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330099532/file/edee/edeeshop/albi-pl/product/galerie/84008/kc_vila_a_princezna_3d_zavrena_pl_rgb-20240402-091157.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "wrozka-i-ksiezniczka_3793.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/84008/wrozka-i-ksiezniczka_3793.bnl",
+          "altUrls": [],
+          "size": 66219520,
+          "sha256": "e1dfc203ded390f6d20129d8dd4fcd5c2c9a4feed563ceab167fb0cb8dad6d11",
+          "headSha256": "6e70984716f5c9f4d69951516c754838eefc90f67d5b731c8d989d9f7177d998",
+          "prefixSha256": "47cd3b148151bd0ebf618786b2d4f0cb0253417133337d3986178980b305ac1f"
+        }
+      ]
+    },
+    {
+      "id": "zeszyt-z-naklejkami-dinozaury",
+      "title": "Zeszyt z naklejkami: Dinozaury",
+      "number": "3653",
+      "pageUrl": "https://www.czytajzalbikiem.pl/zeszyt-z-naklejkami-dinozaury",
+      "pageLastmod": "2025-10-31T14:42:14+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330169259/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92416/92416.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330110823/file/edee/edeeshop/albi-pl/product/galerie/92416/92416_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330111191/file/edee/edeeshop/albi-pl/product/galerie/92416/92416_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330111014/file/edee/edeeshop/albi-pl/product/galerie/92416/92416_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330111373/file/edee/edeeshop/albi-pl/product/galerie/92416/92416_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zeszyt-z-naklejkami-dinozaury_3653.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/92416/zeszyt-z-naklejkami-dinozaury_3653.bnl",
+          "altUrls": [],
+          "size": 29578240,
+          "sha256": "2e52d3027a22c5da9d27d03e44b30d9be0c0afa709c944d2e5666a89c2e226ee",
+          "headSha256": "c7d2c4ae50ac1ae86061029291f1d804bc879622e742bc5c1c3f8063661ec7b2",
+          "prefixSha256": "f237ef4a8d82e27edbf9901e364dcbf0660d2155064067c35b6f02b733e4fb83"
+        }
+      ]
+    },
+    {
+      "id": "zeszyt-z-naklejkami-transport",
+      "title": "Zeszyt z naklejkami: Transport",
+      "number": "3654",
+      "pageUrl": "https://www.czytajzalbikiem.pl/zeszyt-z-naklejkami-transport",
+      "pageLastmod": "2025-10-31T14:37:12+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330168840/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92414/92414.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330109855/file/edee/edeeshop/albi-pl/product/galerie/92414/92414_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330110277/file/edee/edeeshop/albi-pl/product/galerie/92414/92414_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330110075/file/edee/edeeshop/albi-pl/product/galerie/92414/92414_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330110483/file/edee/edeeshop/albi-pl/product/galerie/92414/92414_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zeszyt-z-naklejkami-transport_3654.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/92414/zeszyt-z-naklejkami-transport_3654.bnl",
+          "altUrls": [],
+          "size": 27862528,
+          "sha256": "76e4b3a6f2d1c96b77c3cb69dcec21870480d90a43a3119a78515f62c1f1eaa0",
+          "headSha256": "68f0a6821c45f496d51be6f2a34970820be81a8a1198072ace481b1a5744471a",
+          "prefixSha256": "5524a95f35f0d3e7994b25a4d7584c8284295ecdd3a9805e9bfa697bf080a451"
+        }
+      ]
+    },
+    {
+      "id": "zeszyt-z-naklejkami-zwierzeta",
+      "title": "Zeszyt z naklejkami: Zwierzęta",
+      "number": "3652",
+      "pageUrl": "https://www.czytajzalbikiem.pl/zeszyt-z-naklejkami-zwierzeta",
+      "pageLastmod": "2025-10-31T14:21:03+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330168447/file/edee/edeeshop/albi-pl/product/hlavni-motiv/92413/92413.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330108788/file/edee/edeeshop/albi-pl/product/galerie/92413/92413_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330109199/file/edee/edeeshop/albi-pl/product/galerie/92413/92413_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330108982/file/edee/edeeshop/albi-pl/product/galerie/92413/92413_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330109425/file/edee/edeeshop/albi-pl/product/galerie/92413/92413_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zeszyt-z-naklejkami-zwierzeta_3652.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/92413/zeszyt-z-naklejkami-zwierzeta_3652.bnl",
+          "altUrls": [],
+          "size": 38406144,
+          "sha256": "22a6fcdc4652ce468cc09ad135533a24c1e02c415d1a6b0c3348aaefd81c556b",
+          "headSha256": "c1c5bc6d2fd83d23dab0f99ac8ac6000e43d5efe64f0f554259fe1f75cd60aae",
+          "prefixSha256": "5167dec5c0963131ba367cd5b43b5019d951b256cd744520c4a99601a37eb584"
+        }
+      ]
+    },
+    {
+      "id": "zima",
+      "title": "Zima",
+      "number": "3386",
+      "pageUrl": "https://www.czytajzalbikiem.pl/zima",
+      "pageLastmod": "2025-10-31T14:43:55+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330172626/file/edee/edeeshop/albi-pl/product/hlavni-motiv/98175/98175-20220420-150422.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330119905/file/edee/edeeshop/albi-pl/product/galerie/98175/98175_1-20220420-150436.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330120555/file/edee/edeeshop/albi-pl/product/galerie/98175/98175_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330121041/file/edee/edeeshop/albi-pl/product/galerie/98175/98175_4.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330120795/file/edee/edeeshop/albi-pl/product/galerie/98175/98175_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zima_3386.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/98175/zima_3386.bnl",
+          "altUrls": [],
+          "size": 32520192,
+          "sha256": "1e6be95a761530b76f22fe37310bfe97eac8dc86517e27d389e2ef3123d36d51",
+          "headSha256": "dd48a8c4e3d4e0f78f44d4db3076e0c9a690e061be331be7bb3cc8c8c76ec66d",
+          "prefixSha256": "1562e66570b081e28bfd5dd12e546c3c2b5b59429e39ddbf1a32f5ac797804ad"
+        }
+      ]
+    },
+    {
+      "id": "znam-godziny",
+      "title": "Znam godziny",
+      "number": "3233",
+      "pageUrl": "https://www.czytajzalbikiem.pl/znam-godziny",
+      "pageLastmod": "2025-10-31T14:23:17+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330125976/file/edee/edeeshop/albi-pl/product/hlavni-motiv/16044/16044.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330005242/file/edee/edeeshop/albi-pl/product/galerie/16044/16044_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330004991/file/edee/edeeshop/albi-pl/product/galerie/16044/16044_1.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "znam-godziny_3233.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/16044/znam-godziny_3233.bnl",
+          "altUrls": [],
+          "size": 49684992,
+          "sha256": "c2fed0ad0107173b3cc8dd82c4c3f0079d597e27f049388cd2d392094b7ca815",
+          "headSha256": "b89ace75d2691bbaa433adb70e6d1918d0824cc0cb5a7f7974c6e1c3579e5144",
+          "prefixSha256": "684cf9c4d3c5255fbd568ad1eff20b347c19e72a5a4d32e9224a3f08347c5164"
+        }
+      ]
+    },
+    {
+      "id": "zwierzeta-na-wsi",
+      "title": "Zwierzęta na wsi",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/zwierzeta-na-wsi",
+      "pageLastmod": "2025-10-31T14:32:15+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330149992/file/edee/edeeshop/albi-pl/product/hlavni-motiv/49630/49630-20220321-155747.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330069259/file/edee/edeeshop/albi-pl/product/galerie/49630/49630_1-20220321-155752.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330069798/file/edee/edeeshop/albi-pl/product/galerie/49630/49630_2-20220321-155758.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330070357/file/edee/edeeshop/albi-pl/product/galerie/49630/49630_3-20220321-155804.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330070859/file/edee/edeeshop/albi-pl/product/galerie/49630/49630_4-20220321-155810.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330071375/file/edee/edeeshop/albi-pl/product/galerie/49630/49630_5.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zwierzeta-na-wsi.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/49630/zwierzeta-na-wsi.bnl",
+          "altUrls": [],
+          "size": 40559104,
+          "sha256": "7feb7c50d5e58f481b4263c37ea9aa283f1c7907d81eb0c5da6d703ffab6a6fa",
+          "headSha256": "e2f5659bec42969b52ba6733917956e6922c760308007229e2c97a89af9a060d",
+          "prefixSha256": "9c26a9ad2f0afabf8b1b8d20148e5667575f4d0c2d98dfc087ab8a3d7e96fd2b"
+        }
+      ]
+    },
+    {
+      "id": "zwierzeta-w-zoo",
+      "title": "Zwierzęta w zoo",
+      "number": null,
+      "pageUrl": "https://www.czytajzalbikiem.pl/zwierzeta-w-zoo",
+      "pageLastmod": "2025-10-31T14:33:01+00:00",
+      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330152360/file/edee/edeeshop/albi-pl/product/hlavni-motiv/64736/64736.jpg",
+      "imageUrls": [
+        "https://www.czytajzalbikiem.pl/ver/1716330073934/file/edee/edeeshop/albi-pl/product/galerie/64736/64736_1.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330074141/file/edee/edeeshop/albi-pl/product/galerie/64736/64736_2.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330074357/file/edee/edeeshop/albi-pl/product/galerie/64736/64736_3.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330074874/file/edee/edeeshop/albi-pl/product/galerie/64736/64736_5.jpg",
+        "https://www.czytajzalbikiem.pl/ver/1716330074651/file/edee/edeeshop/albi-pl/product/galerie/64736/64736_4.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "zwierzeta-w-zoo_3501-20230616-150846.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/64736/zwierzeta-w-zoo_3501-20230616-150846.bnl",
+          "altUrls": [],
+          "size": 112104960,
+          "sha256": "785e24d0addc46fdf3fcbc8e48e509653a73e27e2f63782d26dff612266871ff",
+          "headSha256": "aa74ef39e26b9fad9e6b3e8a8c54d890a876e9e4873d38465ee3ea02cadc4df6",
+          "prefixSha256": "c16d7b64d4933d147b639fa6c813fa7ed2bb21a8509007daf4eb0b4fe76de301"
+        }
+      ]
+    }
+  ]
+}

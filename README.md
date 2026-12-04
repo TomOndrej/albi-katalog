@@ -1,16 +1,24 @@
-# Albi Kouzelné čtení book catalog
+# Albi talking pen book catalog
 
 **English** | [Čeština](README.cs.md)
 
-A machine-readable list of the audio files (`.bnl`) for books used with the Albi talking pen ("Albi tužka"), built from the public website [kouzelnecteni.cz](https://www.kouzelnecteni.cz).
+A machine-readable list of the audio files (`.bnl`) for books used with the Albi talking pen ("Albi tužka"), built from Albi's public websites. There is a separate catalog for each website.
 
 > Unofficial project, not affiliated with Albi. The repository contains only metadata and links. The `.bnl` files and images stay on Albi's servers.
 
-## Usage
+## Catalogs
 
-```
-https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalog.json
-```
+| Catalog | Website | Edition | URL |
+|---|---|---|---|
+| `cz` | [kouzelnecteni.cz](https://www.kouzelnecteni.cz) | Kouzelné čtení (Czech) and Tolki | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/cz.json` |
+| `pl` | [czytajzalbikiem.pl](https://www.czytajzalbikiem.pl) | Czytaj z Albikiem (Polish) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/pl.json` |
+| `eu` | [albi.eu](https://www.albi.eu) | Tolki (English, international) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/eu.json` |
+
+`catalog.json` in the repository root is deprecated and no longer updated. Use `catalogs/cz.json` instead.
+
+The Slovak website [kuzelnecitanie.sk](https://www.kuzelnecitanie.sk) is not included: its `robots.txt` disallows the book pages for crawlers.
+
+## Usage
 
 The format is described by [`catalog.schema.json`](catalog.schema.json). Each book has:
 - title and number,
@@ -24,7 +32,7 @@ The same file can belong to several books (e.g. the "Na farmě" expansions). The
 
 ## How the catalog is updated
 
-The GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) runs daily:
+Each catalog has its own GitHub Action ([`catalog-cz.yml`](.github/workflows/catalog-cz.yml), [`catalog-pl.yml`](.github/workflows/catalog-pl.yml), [`catalog-eu.yml`](.github/workflows/catalog-eu.yml)). They share [`_update-catalog.yml`](.github/workflows/_update-catalog.yml) and run daily at different times:
 - It reads `sitemap.xml` and fetches only the pages whose `lastmod` has changed. On Sundays it fetches all pages.
 - It checks the size of every file (HEAD). Checksums are computed only for new files or files whose size changed: they are streamed and never stored. The server sends no ETag and its `Last-Modified` does not reflect file changes, so size is the only change signal.
 - Every successful run updates `checkedAt`. `generatedAt` changes only when the content changes, so a run without changes commits only the new `checkedAt`.
@@ -33,8 +41,10 @@ The GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) r
 ## Running locally
 
 ```
-dotnet run -c Release --project src/AlbiKatalog.Scraper -- --out catalog.json [--full] [--local-cache <folder with .bnl files>]
+dotnet run -c Release --project src/AlbiKatalog.Scraper -- --site <cz|pl|eu> --out catalogs/<site>.json [--full] [--local-cache <folder with .bnl files>]
 ```
+
+`--site` defaults to `cz`. The run fails if the existing catalog at `--out` comes from a different website.
 
 With `--local-cache`, checksums are computed from already downloaded files when their size matches. To build without the .NET 11 SDK, target .NET 10 by setting the environment variable `ALBI_TFM=net10.0`.
 

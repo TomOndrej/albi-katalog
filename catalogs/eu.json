@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T17:33:25+00:00",
+  "checkedAt": "2026-12-04T17:33:25+00:00",
+  "source": "https://www.albi.eu",
+  "books": [
+    {
+      "id": "tolki-animal-kingdoms",
+      "title": "Tolki - Animal Kingdoms",
+      "number": "3230",
+      "pageUrl": "https://www.albi.eu/tolki-animal-kingdoms",
+      "pageLastmod": "2025-10-20T12:54:13+00:00",
+      "coverUrl": "https://www.albi.eu/ver/1760184392270/file/edee/edeeshop/aeu/product/hlavni-motiv/17309/17309.jpg",
+      "imageUrls": [
+        "https://www.albi.eu/ver/1760184359401/file/edee/edeeshop/aeu/product/galerie/17309/17309_2.jpg",
+        "https://www.albi.eu/ver/1760184359309/file/edee/edeeshop/aeu/product/galerie/17309/17309_1.jpg",
+        "https://www.albi.eu/ver/1760184359486/file/edee/edeeshop/aeu/product/galerie/17309/17309_3.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "animal-kingdoms_3230.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/aeu/product/prilohy/17309/animal-kingdoms_3230.bnl",
+          "altUrls": [],
+          "size": 131918848,
+          "sha256": "19f7b10c3ff2c4d2d87d1098350f57fc64d79c2b1aed66a9f5228eeae08f2f87",
+          "headSha256": "dc5e1bc1e69bb089869c5758b1b36e161a1e948a37c309a9e58c755e1acc3cbe",
+          "prefixSha256": "a9d135f334df85ef55a1fb2d4015b417ae4ec25ae184a77a387ca166f54dc26b"
+        }
+      ]
+    },
+    {
+      "id": "tolki-human-body",
+      "title": "Tolki - Human Body",
+      "number": "3841",
+      "pageUrl": "https://www.albi.eu/tolki-human-body",
+      "pageLastmod": "2025-10-20T12:33:45+00:00",
+      "coverUrl": "https://www.albi.eu/ver/1760184396762/file/edee/edeeshop/aeu/product/hlavni-motiv/n0005/50625_1.jpg",
+      "imageUrls": [
+        "https://www.albi.eu/ver/1760184371050/file/edee/edeeshop/aeu/product/galerie/n0005/n0005_2.jpg",
+        "https://www.albi.eu/ver/1760184370886/file/edee/edeeshop/aeu/product/galerie/n0005/50625_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "human_body_3841.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/aeu/product/prilohy/n0005/human_body_3841.bnl",
+          "altUrls": [],
+          "size": 133937664,
+          "sha256": "4f027e6ee561a372670c9bdc7c00fa9deec98362a0e352015ba68675f523d944",
+          "headSha256": "210764b9658ce91a3a2cc0dd863a59b54a6455570905b9a9ee9f20390f981227",
+          "prefixSha256": "970fdc46420b84ede0a101ca71e4277ba411d3c4fdad91889b35b6206ba7cf29"
+        }
+      ]
+    },
+    {
+      "id": "tolki-learning-with-fairytales",
+      "title": "Tolki - Learning with Fairytales",
+      "number": "3338",
+      "pageUrl": "https://www.albi.eu/tolki-learning-with-fairytales",
+      "pageLastmod": "2025-10-20T12:53:09+00:00",
+      "coverUrl": "https://www.albi.eu/ver/1760184396427/file/edee/edeeshop/aeu/product/hlavni-motiv/n0002-2/n0002_2.jpg",
+      "imageUrls": [
+        "https://www.albi.eu/ver/1760184369862/file/edee/edeeshop/aeu/product/galerie/n0002-2/16578_4.jpg",
+        "https://www.albi.eu/ver/1760184369780/file/edee/edeeshop/aeu/product/galerie/n0002-2/16578_3.jpg",
+        "https://www.albi.eu/ver/1760184369661/file/edee/edeeshop/aeu/product/galerie/n0002-2/16578_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "learning-with-fairytales_3338.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/aeu/product/prilohy/n0002-2/learning-with-fairytales_3338.bnl",
+          "altUrls": [],
+          "size": 85812224,
+          "sha256": "8b98d879ff96844aee3c0b82878a7b5076191f5623047304ab5cc891c9a6e78d",
+          "headSha256": "dc94e2496a73f9ae7fb781ec2b12bfccf802eb2579728799117491e753025ba3",
+          "prefixSha256": "5c801c28b8ed716b3650ea0c33cb2fafe521feeff9c266c5f740167f59f0e383"
+        }
+      ]
+    },
+    {
+      "id": "tolki-my-first-colours-and-shapes",
+      "title": "Tolki - My First Colours and Shapes",
+      "number": "3276",
+      "pageUrl": "https://www.albi.eu/tolki-my-first-colours-and-shapes",
+      "pageLastmod": "2025-10-20T12:53:38+00:00",
+      "coverUrl": "https://www.albi.eu/ver/1760184392118/file/edee/edeeshop/aeu/product/hlavni-motiv/17308/17308.jpg",
+      "imageUrls": [
+        "https://www.albi.eu/ver/1760184358953/file/edee/edeeshop/aeu/product/galerie/17308/17308_1.jpg",
+        "https://www.albi.eu/ver/1760184359137/file/edee/edeeshop/aeu/product/galerie/17308/17308_3.jpg",
+        "https://www.albi.eu/ver/1760184359039/file/edee/edeeshop/aeu/product/galerie/17308/17308_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "my-first-colours-and-shapes_3276.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/aeu/product/prilohy/17308/my-first-colours-and-shapes_3276.bnl",
+          "altUrls": [],
+          "size": 113656320,
+          "sha256": "0d33543838d64e6cc82d8790623fcf6aab0de7b1a1394cfb59e10fafabc60ec9",
+          "headSha256": "b5d4dac400bc15f1ba3277b9f6776ff83d7f0ec01c949c519e4f37332ec6ca79",
+          "prefixSha256": "b4e016cd71ca86c555b7ed38a8876ea1fd7cb76435551e318ac72b6759c1d4ba"
+        }
+      ]
+    },
+    {
+      "id": "tolki-world-atlas",
+      "title": "Tolki - World Atlas",
+      "number": "3559",
+      "pageUrl": "https://www.albi.eu/tolki-world-atlas",
+      "pageLastmod": "2025-10-20T12:52:44+00:00",
+      "coverUrl": "https://www.albi.eu/ver/1760184396602/file/edee/edeeshop/aeu/product/hlavni-motiv/n0004/n0004.jpg",
+      "imageUrls": [
+        "https://www.albi.eu/ver/1760184370472/file/edee/edeeshop/aeu/product/galerie/n0004/17307_4.jpg",
+        "https://www.albi.eu/ver/1760184370382/file/edee/edeeshop/aeu/product/galerie/n0004/17307_3.jpg",
+        "https://www.albi.eu/ver/1760184370306/file/edee/edeeshop/aeu/product/galerie/n0004/17307_2.jpg"
+      ],
+      "files": [
+        {
+          "fileName": "world-atlas_3559.bnl",
+          "url": "https://albidownload.eu/file/edee/edeeshop/aeu/product/prilohy/n0004/world-atlas_3559.bnl",
+          "altUrls": [],
+          "size": 85375488,
+          "sha256": "ac9984342571fab945b5f5e316b028d18d3b5c1c5eacdd57731910846ae0cc40",
+          "headSha256": "e7da7f1eb88c4cf4044af0947d5e4558f9c4d4c4f8dd7e8d18190ebe251b62a6",
+          "prefixSha256": "c1d0efdf651ad79ce3aabe160d35fe30a9e14976b92d85282f1363e2f2275522"
+        }
+      ]
+    }
+  ]
+}
