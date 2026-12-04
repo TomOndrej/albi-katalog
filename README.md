@@ -27,7 +27,7 @@ The same file can belong to several books (e.g. the "Na farmě" expansions). The
 The GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) runs daily:
 - It reads `sitemap.xml` and fetches only the pages whose `lastmod` has changed. On Sundays it fetches all pages.
 - It checks the size of every file (HEAD). Checksums are computed only for new files or files whose size changed: they are streamed and never stored. The server sends no ETag and its `Last-Modified` does not reflect file changes, so size is the only change signal.
-- It commits only when something changed. If nothing changes for 25 days, it still updates `checkedAt`.
+- Every successful run updates `checkedAt`. `generatedAt` changes only when the content changes, so a run without changes commits only the new `checkedAt`.
 - It has safeguards: if the number of books drops by more than 20 % or pages fail to load, the catalog is not overwritten and the run fails.
 
 ## Running locally

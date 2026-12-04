@@ -27,7 +27,7 @@ Stejný soubor může patřit k více knížkám (např. rozšíření „Na far
 GitHub Action [`update-catalog.yml`](.github/workflows/update-catalog.yml) běží denně:
 - Načte `sitemap.xml` a stáhne jen stránky, které se podle `lastmod` změnily. V neděli projde všechny stránky.
 - U všech souborů ověří velikost (HEAD). Kontrolní součty počítá jen u nových souborů nebo u souborů se změněnou velikostí: stáhne je proudově a nikam je neukládá. Server neposílá ETag a jeho `Last-Modified` neodpovídá změně souboru, proto se změna pozná jen podle velikosti.
-- Commit vytvoří jen při změně. Pokud se 25 dní nic nezmění, zapíše aspoň nové `checkedAt`.
+- Každý úspěšný běh zapíše nové `checkedAt`. `generatedAt` se mění jen při změně obsahu, takže běh beze změn commitne jen nové `checkedAt`.
 - Má pojistky: když knížek ubude o víc než 20 % nebo se nepodaří načíst stránky, katalog se nepřepíše a běh selže.
 
 ## Lokální spuštění
