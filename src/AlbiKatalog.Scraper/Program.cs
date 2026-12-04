@@ -11,7 +11,7 @@ if (opts is null)
           --max-hash-gb <n>       max GB downloaded for hashing in one run
           --max-concurrency <n>   concurrent requests (default 2)
           --delay-ms <n>          pause after each request (default 300)
-          --keepalive-days <n>    rewrite checkedAt even without changes after n days (default 25)
+          --keepalive-days <n>    rewrite checkedAt even without changes after n days (default 0 = every run)
           --min-ratio <0-1>       min ratio of books compared to the previous catalog (default 0.8)
         """);
     return 2;
@@ -84,7 +84,7 @@ static Options? ParseArgs(string[] a)
     string? outPath = null, previous = null, localCache = null;
     bool full = false;
     double? maxGb = null, minRatio = 0.8;
-    int conc = 2, delay = 300, keepalive = 25;
+    int conc = 2, delay = 300, keepalive = 0;
     try
     {
         for (var i = 0; i < a.Length; i++)
