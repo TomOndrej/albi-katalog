@@ -5,8 +5,7 @@ public sealed record UpdateOptions
     public bool Full { get; init; }
     public string? LocalCache { get; init; }
     public long? MaxHashBytes { get; init; }
-    public string SitemapUrl { get; init; } = "https://www.kouzelnecteni.cz/sitemap.xml";
-    public string Host { get; init; } = "www.kouzelnecteni.cz";
+    public SiteConfig Site { get; init; } = Sites.Cz;
     /// <summary>Fraction of page fetches that may fail before the run is considered failed.</summary>
     public double MaxPageFailureRatio { get; init; } = 0.2;
 }
@@ -20,7 +19,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
     /// <summary>Builds the new catalog content (without timestamps; the caller fills them in).</summary>
     public async Task<Catalog> BuildAsync(Catalog? previous, CancellationToken ct)
     {
-        var sitemap = SitemapReader.Parse(await http.GetStringAsync(options.SitemapUrl, ct), options.Host);
+        var sitemap = SitemapReader.Parse(await http.GetStringAsync(options.Site.SitemapUrl, ct), options.Site.Host);
         log.WriteLine($"Sitemap: {sitemap.Count} URLs.");
 
         var prevBooks = previous?.Books.ToDictionary(b => b.PageUrl, StringComparer.Ordinal) ?? [];
@@ -103,7 +102,7 @@ public sealed class CatalogUpdater(PoliteHttp http, UpdateOptions options, TextW
             .OrderBy(b => b.Id, StringComparer.Ordinal)
             .ToList();
 
-        return new Catalog { Books = books };
+        return new Catalog { Source = options.Site.BaseUrl, Books = books };
     }
 
     private static List<string> PrevImages(Book b) =>

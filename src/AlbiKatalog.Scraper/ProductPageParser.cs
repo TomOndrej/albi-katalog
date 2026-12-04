@@ -26,6 +26,10 @@ public static partial class ProductPageParser
     [GeneratedRegex(@"_(\d{3,5})\.bnl$", RegexOptions.IgnoreCase)]
     private static partial Regex NumberSuffix();
 
+    // Some newer files put the number first, e.g. "4019_elementarz_przedszkolaka.bnl".
+    [GeneratedRegex(@"^(\d{3,5})_.*\.bnl$", RegexOptions.IgnoreCase)]
+    private static partial Regex NumberPrefix();
+
     /// <summary>Returns null when the page contains no .bnl file (it is not a book page).</summary>
     public static ParsedPage? Parse(string html, Uri pageUrl)
     {
@@ -59,6 +63,7 @@ public static partial class ProductPageParser
     public static string? NumberFromFileName(string fileName)
     {
         var m = NumberSuffix().Match(fileName);
+        if (!m.Success) m = NumberPrefix().Match(fileName);
         return m.Success ? m.Groups[1].Value : null;
     }
 

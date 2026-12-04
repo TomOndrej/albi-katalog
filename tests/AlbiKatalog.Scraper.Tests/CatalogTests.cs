@@ -68,6 +68,13 @@ public class CatalogTests
         Assert.Equal(CatalogJson.ContentFingerprint(a), CatalogJson.ContentFingerprint(b));
     }
 
+    [Fact]
+    public void Fingerprint_DiffersBySource()
+    {
+        var a = new Catalog { Source = Sites.Cz.BaseUrl };
+        Assert.NotEqual(CatalogJson.ContentFingerprint(a), CatalogJson.ContentFingerprint(a with { Source = Sites.Pl.BaseUrl }));
+    }
+
     [Theory]
     [InlineData(100)]
     [InlineData(FileHasher.PrefixSize)]

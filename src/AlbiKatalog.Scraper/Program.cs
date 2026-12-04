@@ -3,8 +3,9 @@ using AlbiKatalog.Scraper;
 var opts = ParseArgs(args);
 if (opts is null)
 {
-    Console.Error.WriteLine("""
+    Console.Error.WriteLine($"""
         Usage: AlbiKatalog.Scraper --out catalog.json [options]
+          --site <id>             website to scrape: {string.Join(", ", Sites.All.Select(s => $"{s.Id} ({s.BaseUrl})"))}; default cz
           --previous <file>       previous catalog (default = --out)
           --full                  fetch all pages, not only changed ones
           --local-cache <dir>     hash local .bnl files when their size matches
@@ -20,6 +21,12 @@ if (opts is null)
 var now = DateTimeOffset.UtcNow;
 now = new DateTimeOffset(now.Year, now.Month, now.Day, now.Hour, now.Minute, now.Second, TimeSpan.Zero);
 var previous = CatalogJson.TryLoad(opts.Previous);
+var site = opts.Update.Site;
+if (previous is { Source.Length: > 0 } && !string.Equals(previous.Source, site.BaseUrl, StringComparison.OrdinalIgnoreCase))
+{
+    Console.Error.WriteLine($"ERROR: previous catalog is from {previous.Source}, not {site.BaseUrl} – check --site and --out.");
+    return 1;
+}
 
 using var http = new PoliteHttp(opts.MaxConcurrency, TimeSpan.FromMilliseconds(opts.DelayMs),
     "AlbiKatalog/1.0 (+https://github.com/TomOndrej/albi-katalog)");
@@ -71,7 +78,7 @@ if (toWrite is not null)
 
 var files = built.Books.Sum(b => b.Files.Count);
 var missingHash = built.Books.Sum(b => b.Files.Count(f => f.Sha256 is null));
-Console.WriteLine($"Result: {reason}; books {built.Books.Count}, files {files}, missing hash {missingHash}; " +
+Console.WriteLine($"Result ({site.Id}): {reason}; books {built.Books.Count}, files {files}, missing hash {missingHash}; " +
                   $"pages fetched {updater.PagesFetched}, files hashed {updater.FilesHashed}.");
 
 if (Environment.GetEnvironmentVariable("GITHUB_OUTPUT") is { Length: > 0 } ghOut)
@@ -82,6 +89,7 @@ return 0;
 static Options? ParseArgs(string[] a)
 {
     string? outPath = null, previous = null, localCache = null;
+    var site = Sites.Cz;
     bool full = false;
     double? maxGb = null, minRatio = 0.8;
     int conc = 2, delay = 300, keepalive = 0;
@@ -91,6 +99,10 @@ static Options? ParseArgs(string[] a)
         {
             switch (a[i])
             {
+                case "--site":
+                    if (Sites.Find(a[++i]) is not { } s) return null;
+                    site = s;
+                    break;
                 case "--out": outPath = a[++i]; break;
                 case "--previous": previous = a[++i]; break;
                 case "--full": full = true; break;
@@ -109,6 +121,7 @@ static Options? ParseArgs(string[] a)
     if (outPath is null || conc < 1) return null;
     return new Options(outPath, previous ?? outPath, conc, delay, keepalive, minRatio ?? 0.8, new UpdateOptions
     {
+        Site = site,
         Full = full,
         LocalCache = localCache,
         MaxHashBytes = maxGb is null ? null : (long)(maxGb.Value * 1024 * 1024 * 1024),

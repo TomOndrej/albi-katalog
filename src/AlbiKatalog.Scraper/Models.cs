@@ -5,7 +5,8 @@ public sealed record Catalog
     public int SchemaVersion { get; init; } = 1;
     public DateTimeOffset GeneratedAt { get; init; }
     public DateTimeOffset CheckedAt { get; init; }
-    public string Source { get; init; } = "https://www.kouzelnecteni.cz";
+    /// <summary>Base URL of the website the catalog was built from.</summary>
+    public string Source { get; init; } = "";
     public List<Book> Books { get; init; } = [];
 }
 
@@ -14,7 +15,7 @@ public sealed record Book
     /// <summary>Slug of the book page, e.g. "velka-kniha-her".</summary>
     public required string Id { get; init; }
     public required string Title { get; init; }
-    /// <summary>Book number taken from the _NNNN suffix of the file name, otherwise null.</summary>
+    /// <summary>Book number taken from the _NNNN suffix (or NNNN_ prefix) of the file name, otherwise null.</summary>
     public string? Number { get; init; }
     public required string PageUrl { get; init; }
     public DateTimeOffset? PageLastmod { get; init; }
