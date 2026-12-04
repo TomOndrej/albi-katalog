@@ -4,7 +4,7 @@ var opts = ParseArgs(args);
 if (opts is null)
 {
     Console.Error.WriteLine($"""
-        Usage: AlbiKatalog.Scraper --out catalog.json [options]
+        Usage: AlbiKatalog.Scraper --site <id> --out catalogs/<id>.json [options]
           --site <id>             website to scrape: {string.Join(", ", Sites.All.Select(s => $"{s.Id} ({s.BaseUrl})"))}; default cz
           --previous <file>       previous catalog (default = --out)
           --full                  fetch all pages, not only changed ones

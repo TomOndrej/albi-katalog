@@ -14,8 +14,6 @@ Strojově čitelný seznam zvukových souborů (`.bnl`) ke knížkám pro Albi t
 | `pl` | [czytajzalbikiem.pl](https://www.czytajzalbikiem.pl) | Czytaj z Albikiem (polsky) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/pl.json` |
 | `eu` | [albi.eu](https://www.albi.eu) | Tolki (anglicky, mezinárodní) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/eu.json` |
 
-`catalog.json` v kořeni repozitáře je zastaralý a už se neaktualizuje. Místo něj použijte `catalogs/cz.json`.
-
 Slovenský web [kuzelnecitanie.sk](https://www.kuzelnecitanie.sk) zahrnutý není: jeho `robots.txt` stránky s knížkami robotům zakazuje.
 
 ## Použití

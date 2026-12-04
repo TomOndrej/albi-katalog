@@ -14,8 +14,6 @@ A machine-readable list of the audio files (`.bnl`) for books used with the Albi
 | `pl` | [czytajzalbikiem.pl](https://www.czytajzalbikiem.pl) | Czytaj z Albikiem (Polish) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/pl.json` |
 | `eu` | [albi.eu](https://www.albi.eu) | Tolki (English, international) | `https://raw.githubusercontent.com/TomOndrej/albi-katalog/main/catalogs/eu.json` |
 
-`catalog.json` in the repository root is deprecated and no longer updated. Use `catalogs/cz.json` instead.
-
 The Slovak website [kuzelnecitanie.sk](https://www.kuzelnecitanie.sk) is not included: its `robots.txt` disallows the book pages for crawlers.
 
 ## Usage
