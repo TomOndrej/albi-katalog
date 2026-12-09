@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:13:26+00:00",
-  "checkedAt": "2026-12-08T15:11:17+00:00",
+  "generatedAt": "2026-12-09T17:38:54+00:00",
+  "checkedAt": "2026-12-09T17:38:54+00:00",
   "source": "https://www.czytajzalbikiem.pl",
   "books": [
     {
@@ -1663,9 +1663,9 @@
     {
       "id": "nasza-przyroda",
       "title": "Nasza przyroda",
-      "number": null,
+      "number": "3578",
       "pageUrl": "https://www.czytajzalbikiem.pl/nasza-przyroda",
-      "pageLastmod": "2025-10-31T14:21:40+00:00",
+      "pageLastmod": "2026-12-08T12:56:42+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330170729/file/edee/edeeshop/albi-pl/product/hlavni-motiv/94289/94289.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1716330114236/file/edee/edeeshop/albi-pl/product/galerie/94289/94289_1.jpg",
@@ -1674,13 +1674,13 @@
       ],
       "files": [
         {
-          "fileName": "3578-nasza-przyroda.bnl",
-          "url": "https://albidownload.eu/file/edee/edeeshop/albi-pl/product/prilohy/94289/3578-nasza-przyroda.bnl",
+          "fileName": "nasza-przyroda_3578.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/nasza-przyroda_3578.bnl",
           "altUrls": [],
-          "size": 259572224,
-          "sha256": "377c9bb6a730fe74e1353f4c34870cdd11c0fecff69ed50b5ef8169aec39c1bb",
-          "headSha256": "4baa7fe66e481dcf7eb05f9f67874b24e9aff319d459e59711b6ff0e489c3e43",
-          "prefixSha256": "8d4f31606abe875298a76ac0d2b31c92f8f1a13b7a48320dc9e6d6f31626eb20"
+          "size": 259724288,
+          "sha256": "1760ee64cdec664f7c76f3b680b1846d62754fe4d1e0178084c0287bafbe3edd",
+          "headSha256": "0fb4ac0b27cb147e0c2ba5f4be96ea71290cb1a55bc81c24eb735efffff9c883",
+          "prefixSha256": "be4173a75e9ddce252bfd90a4ffa6a06b23c7748cc2c67df1001ebcccd4d089e"
         }
       ]
     },
