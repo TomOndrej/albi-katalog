@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:38:54+00:00",
-  "checkedAt": "2026-12-13T18:51:22+00:00",
+  "generatedAt": "2026-12-14T20:26:02+00:00",
+  "checkedAt": "2026-12-14T20:26:02+00:00",
   "source": "https://www.czytajzalbikiem.pl",
   "books": [
     {
@@ -157,7 +157,7 @@
       "title": "Było sobie życie",
       "number": "4013",
       "pageUrl": "https://www.czytajzalbikiem.pl/bylo-sobie-zycie",
-      "pageLastmod": "2026-03-10T07:32:38+00:00",
+      "pageLastmod": "2026-12-14T11:55:26+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1754992395304/file/edee/2025/08/54819.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1754992563443/file/edee/2025/08/54819_4.jpg",
@@ -168,12 +168,12 @@
       "files": [
         {
           "fileName": "4013_bylo_sobie_zycie.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/01/4013_bylo_sobie_zycie.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4013_bylo_sobie_zycie.bnl",
           "altUrls": [],
-          "size": 303493120,
-          "sha256": "86794fe01cc7a808931273b8e08612334cef763e667bff67d9fe89a690a8fbe5",
-          "headSha256": "eab2b22976dbb5a359eead2c8ac7bfbfe0d7cfdc505e25a448ca7bd85e0ddf0c",
-          "prefixSha256": "1359da21c5bfbecc2aa334a88d0a0fda5660af7b0fafb8825792ed596f9b409c"
+          "size": 303631872,
+          "sha256": "630149b4be4bf4af00fe5fb2846160df2d58893373f4421edb47677e689176cd",
+          "headSha256": "79ad42d35a97fb676fde880ec6c7f152c7b938bcdc7bb4696b68e0efc9b4a94d",
+          "prefixSha256": "67a6f249eb6f307d0aacfb8a49eaf80d4268706403697bf01d6bf4e359fcb6b9"
         }
       ]
     },
