@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:00:49+00:00",
-  "checkedAt": "2026-12-20T09:55:08+00:00",
+  "generatedAt": "2026-12-21T11:30:41+00:00",
+  "checkedAt": "2026-12-21T11:30:41+00:00",
   "source": "https://www.czytajzalbikiem.pl",
   "books": [
     {
@@ -180,9 +180,9 @@
     {
       "id": "cialo-czlowieka",
       "title": "Ciało człowieka",
-      "number": null,
+      "number": "2494",
       "pageUrl": "https://www.czytajzalbikiem.pl/cialo-czlowieka",
-      "pageLastmod": "2025-10-31T14:34:09+00:00",
+      "pageLastmod": "2026-12-21T08:56:47+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330157929/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72304/72304-20220920-150536.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1716330084353/file/edee/edeeshop/albi-pl/product/galerie/72304/72304_1-20220920-150545.jpg",
@@ -192,40 +192,13 @@
       ],
       "files": [
         {
-          "fileName": "1705398757-cialo-czlowieka-20250721-110521.bnl",
-          "url": "https://albidownload.eu/file/edee/2025/07/1705398757-cialo-czlowieka-20250721-110521.bnl",
+          "fileName": "cialo-czlowieka_2494.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/cialo-czlowieka_2494.bnl",
           "altUrls": [],
-          "size": 116884992,
-          "sha256": "03c49a9f18956890a4131a5420c20150f06f442e831475ea5677c45f86bef775",
-          "headSha256": "7fd152327d226da5f14b25c1b0e21954c08e277585b02c0dcb4cd10da55c6dec",
-          "prefixSha256": "0a849e466ce448b62792f92c22c14a90137227daf1784e0fc8d81a2a7d5d83a1"
-        }
-      ]
-    },
-    {
-      "id": "cialo-czlowieka-zestaw-z-piorem",
-      "title": "Ciało człowieka - zestaw z piórem",
-      "number": null,
-      "pageUrl": "https://www.czytajzalbikiem.pl/cialo-czlowieka-zestaw-z-piorem",
-      "pageLastmod": "2026-12-15T12:16:53+00:00",
-      "coverUrl": "https://www.czytajzalbikiem.pl/ver/1745322370698/file/edee/2025/04/54294.jpg",
-      "imageUrls": [
-        "https://www.czytajzalbikiem.pl/ver/1745322426348/file/edee/2025/04/54294_2.jpg",
-        "https://www.czytajzalbikiem.pl/ver/1745322423346/file/edee/2025/04/54294_1.jpg",
-        "https://www.czytajzalbikiem.pl/ver/1745322442133/file/edee/2025/04/54294_7.jpg",
-        "https://www.czytajzalbikiem.pl/ver/1745322441236/file/edee/2025/04/54294_6.jpg",
-        "https://www.czytajzalbikiem.pl/ver/1745322436561/file/edee/2025/04/54294_5.jpg",
-        "https://www.czytajzalbikiem.pl/ver/1745322433459/file/edee/2025/04/54294_4.jpg"
-      ],
-      "files": [
-        {
-          "fileName": "1705398757-cialo-czlowieka-20250721-104906.bnl",
-          "url": "https://albidownload.eu/file/edee/2025/07/1705398757-cialo-czlowieka-20250721-104906.bnl",
-          "altUrls": [],
-          "size": 116884992,
-          "sha256": "03c49a9f18956890a4131a5420c20150f06f442e831475ea5677c45f86bef775",
-          "headSha256": "7fd152327d226da5f14b25c1b0e21954c08e277585b02c0dcb4cd10da55c6dec",
-          "prefixSha256": "0a849e466ce448b62792f92c22c14a90137227daf1784e0fc8d81a2a7d5d83a1"
+          "size": 117048832,
+          "sha256": "fb40a036698980c1790f41c756e80a270d33c2b3175bbedb06d971743fb1d790",
+          "headSha256": "269083666d143642ebe65282d69b4ebd9057675bb4004c27cc97733cc3cdbfaf",
+          "prefixSha256": "92bc6be106e1a01262d8bf9a2f9d1419d930cc8687aef662517825ebf4558a09"
         }
       ]
     },
