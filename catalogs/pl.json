@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:30:41+00:00",
-  "checkedAt": "2026-12-28T12:48:04+00:00",
+  "generatedAt": "2026-12-29T11:59:52+00:00",
+  "checkedAt": "2026-12-29T11:59:52+00:00",
   "source": "https://www.czytajzalbikiem.pl",
   "books": [
     {
@@ -358,9 +358,9 @@
     {
       "id": "globus-junior",
       "title": "Globus junior",
-      "number": null,
+      "number": "4088",
       "pageUrl": "https://www.czytajzalbikiem.pl/globus-junior",
-      "pageLastmod": "2026-09-16T11:24:32+00:00",
+      "pageLastmod": "2026-12-29T09:55:25+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785841883456/file/edee/2026/08/82357.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1785841999016/file/edee/2026/08/82357_1.jpg",
@@ -370,8 +370,8 @@
       ],
       "files": [
         {
-          "fileName": "1784196189-4088_globus-junior.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/08/1784196189-4088_globus-junior.bnl",
+          "fileName": "4088_globus-junior.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4088_globus-junior.bnl",
           "altUrls": [],
           "size": 96668160,
           "sha256": "2f8a0d1bbda8d65ffd7baa87f36a1c22ffdef40a2bd262afa505b99b9f5ded8b",
@@ -482,7 +482,7 @@
       "title": "Elementarz przedszkolaka – zestaw z piórem",
       "number": "4019",
       "pageUrl": "https://www.czytajzalbikiem.pl/https/albipolska.pl/zestaw-elementarz-przedszkolaka",
-      "pageLastmod": "2026-12-15T12:19:35+00:00",
+      "pageLastmod": "2026-12-29T10:33:59+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1742208651565/file/edee/2025/03/54292.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1742209102881/file/edee/2025/03/54292_2.jpg",
@@ -495,8 +495,8 @@
       ],
       "files": [
         {
-          "fileName": "4019_elementarz_przedszkolaka-20260302-103203.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/03/4019_elementarz_przedszkolaka-20260302-103203.bnl",
+          "fileName": "4019_elementarz_przedszkolaka.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4019_elementarz_przedszkolaka.bnl",
           "altUrls": [],
           "size": 148827648,
           "sha256": "9516553628d4e7420908cfd1617ec88f5dd331128cadba4eac99b9f588df5b02",
@@ -888,9 +888,9 @@
     {
       "id": "ksiazka-szkola-pelna-ortografii",
       "title": "Szkoła pełna ortografii",
-      "number": null,
+      "number": "4050",
       "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-szkola-pelna-ortografii",
-      "pageLastmod": "2026-09-16T11:59:14+00:00",
+      "pageLastmod": "2026-12-29T10:21:25+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1771591570685/file/edee/2026/02/bez-tytulu.png",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1771591684325/file/edee/2026/02/1-20260220-134804.png",
@@ -899,8 +899,8 @@
       ],
       "files": [
         {
-          "fileName": "1770634713-4050_szkola-pelna-ortografii.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/02/1770634713-4050_szkola-pelna-ortografii.bnl",
+          "fileName": "4050_szkola-pelna-ortografii.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4050_szkola-pelna-ortografii.bnl",
           "altUrls": [],
           "size": 189751296,
           "sha256": "6b3a84b3dc5f2f615b53b20f54bcba6de250f326d2381211aa0172816a3b1cbc",
@@ -1370,7 +1370,7 @@
       "title": "Mój pierwszy elementarz",
       "number": null,
       "pageUrl": "https://www.czytajzalbikiem.pl/moj-pierwszy-elementarz",
-      "pageLastmod": "2026-06-01T08:02:00+00:00",
+      "pageLastmod": "2026-12-29T10:54:51+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330155376/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72285/72285-20220321-160208.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1716330080427/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_1-20220321-160212.jpg",
@@ -1381,8 +1381,8 @@
       ],
       "files": [
         {
-          "fileName": "1763633859-moj-pierwszy-elementarz_2495-2025-11-20.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/06/1763633859-moj-pierwszy-elementarz_2495-2025-11-20.bnl",
+          "fileName": "moj-pierwszy-elementarz_2495_2025.11.20-20261229-115404.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/moj-pierwszy-elementarz_2495_2025.11.20-20261229-115404.bnl",
           "altUrls": [],
           "size": 69166080,
           "sha256": "6842b4299d20093d6a8cf843b580395f650052158a1178a01f279c9d34ae694a",
@@ -1586,9 +1586,9 @@
     {
       "id": "my-first-book-of-english-3",
       "title": "My First Book of English 3",
-      "number": null,
+      "number": "4101",
       "pageUrl": "https://www.czytajzalbikiem.pl/my-first-book-of-english-3",
-      "pageLastmod": "2026-09-02T07:43:00+00:00",
+      "pageLastmod": "2026-12-29T10:40:16+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785844203992/file/edee/2026/08/68171.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1785844280058/file/edee/2026/08/68171_2.jpg",
@@ -1598,8 +1598,8 @@
       ],
       "files": [
         {
-          "fileName": "1784545739-4101_pl_english_actions.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/08/1784545739-4101_pl_english_actions.bnl",
+          "fileName": "4101_pl_english_actions.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4101_pl_english_actions.bnl",
           "altUrls": [],
           "size": 27921408,
           "sha256": "50d618cd9953be5e44d2f4fa5ba5104fceda660b2f0c4882589b90b916964f95",
