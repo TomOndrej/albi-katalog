@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T11:59:52+00:00",
-  "checkedAt": "2026-12-29T11:59:52+00:00",
+  "generatedAt": "2026-12-30T11:33:31+00:00",
+  "checkedAt": "2026-12-30T11:33:31+00:00",
   "source": "https://www.czytajzalbikiem.pl",
   "books": [
     {
@@ -813,7 +813,7 @@
       "title": "Mitologia grecka",
       "number": "4014",
       "pageUrl": "https://www.czytajzalbikiem.pl/ksiazka-mitologia",
-      "pageLastmod": "2025-10-31T14:55:52+00:00",
+      "pageLastmod": "2026-12-29T12:35:41+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1743672024300/file/edee/2025/04/64557.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1743672062112/file/edee/2025/04/64557_5.jpg",
@@ -824,8 +824,8 @@
       ],
       "files": [
         {
-          "fileName": "4014_mitologia_grecka-20250514-143308.bnl",
-          "url": "https://albidownload.eu/file/edee/2025/05/4014_mitologia_grecka-20250514-143308.bnl",
+          "fileName": "4014_mitologia_grecka.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4014_mitologia_grecka.bnl",
           "altUrls": [],
           "size": 227290112,
           "sha256": "f8845ea84570343d3bf094d1d718663eaeb276ef8314697764a4d635ae06ea82",
@@ -1159,9 +1159,9 @@
     {
       "id": "memo-logopedyczne-rykodzwieki",
       "title": "Memory logopedyczne – Rykodźwięki",
-      "number": null,
+      "number": "4110",
       "pageUrl": "https://www.czytajzalbikiem.pl/memo-logopedyczne-rykodzwieki",
-      "pageLastmod": "2026-09-07T10:45:29+00:00",
+      "pageLastmod": "2026-12-29T11:01:36+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1785845120671/file/edee/2026/08/80828.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1785845194966/file/edee/2026/08/80828_2.jpg",
@@ -1169,8 +1169,8 @@
       ],
       "files": [
         {
-          "fileName": "1784548306-4110_rykodzwieki.bnl",
-          "url": "https://albidownload.eu/file/edee/2026/08/1784548306-4110_rykodzwieki.bnl",
+          "fileName": "4110_rykodzwieki.bnl",
+          "url": "https://albidownload.eu/file/edee/2026/12/4110_rykodzwieki.bnl",
           "altUrls": [],
           "size": 9933824,
           "sha256": "66adb3f949f872cf484987d1eef5ce5f694b739d3dc640a31ab89a28992781e4",
@@ -1370,7 +1370,7 @@
       "title": "Mój pierwszy elementarz",
       "number": null,
       "pageUrl": "https://www.czytajzalbikiem.pl/moj-pierwszy-elementarz",
-      "pageLastmod": "2026-12-29T10:54:51+00:00",
+      "pageLastmod": "2026-12-29T10:56:38+00:00",
       "coverUrl": "https://www.czytajzalbikiem.pl/ver/1716330155376/file/edee/edeeshop/albi-pl/product/hlavni-motiv/72285/72285-20220321-160208.jpg",
       "imageUrls": [
         "https://www.czytajzalbikiem.pl/ver/1716330080427/file/edee/edeeshop/albi-pl/product/galerie/72285/72285_1-20220321-160212.jpg",
